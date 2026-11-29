@@ -40,7 +40,10 @@ export function select(items, existing, now = new Date()) {
   const fresh = items.filter(i => !existing.some(e => e.sourceLibraryId === i.sourceLibraryId || e.slug === i.slug || norm(e.title || '') === norm(i.title) || e.topicKey === i.topicKey));
   const sorted = fresh.sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt));
   const unique = sorted.filter((i,n,a)=>a.findIndex(j=>j.sourceLibraryId===i.sourceLibraryId || j.slug===i.slug || j.topicKey===i.topicKey || norm(j.title)===norm(i.title))===n);
-  return [...unique.filter(i=>day(i.publishedAt)===day(now)).slice(0,1), ...unique.filter(i=>day(i.publishedAt)<day(now)).slice(0,3)];
+  if (existing.some(e=>e.publishedAt && day(e.publishedAt)===day(now))) return [];
+  const today=unique.filter(i=>day(i.publishedAt)===day(now));
+  const global=today.filter(i=>i.editionRole==='global'), science=today.filter(i=>i.editionRole==='space' || i.editionRole==='climate');
+  return global.length===1 && science.length===1 ? [global[0],science[0]] : [];
 }
 
 async function request(path, body) {
@@ -94,7 +97,7 @@ export async function checkImage(url, fetcher = fetch) {
 
 export async function main() {
   const check = process.argv.includes('--check');
-  const query = '*[_type == "article"]{_id,title,"slug":slug.current,sourceLibraryId,topicKey}';
+  const query = '*[_type == "article"]{_id,title,"slug":slug.current,sourceLibraryId,topicKey,publishedAt}';
   const {result:existing} = await request('/query/production?query='+encodeURIComponent(query));
   if(check) {
     await request('/mutate/production',{mutations:[{createIfNotExists:{_id:'drafts.athena-publisher-health',_type:'publisherHealth',purpose:'Private publisher credential check'}},{patch:{id:'drafts.athena-publisher-health',set:{checkedAt:new Date().toISOString()}}}]});
@@ -126,15 +129,11 @@ export async function main() {
   }
   if(held.length) await summary('Held articles:\n'+held.join('\n'));
   const selected = select(items,existing);
-  for(const item of selected) {
-    try {
-    for(const picture of [item.image,...(item.inlineImages || [])]) {
-      await checkImage(picture.url);
-    }
-    await request('/mutate/production?visibility=sync',{mutations:documents(item).map(doc=>({createIfNotExists:doc}))});
-    await summary('CMS saved: '+item.slug);
-    await summary('Verified live: '+await verifyPage(item));
-    } catch(e) { held.push(item.slug+': '+e.message); await summary('Held: '+item.slug+': '+e.message); }
+  if(selected.length===2) {
+    for(const item of selected) for(const picture of [item.image,...item.inlineImages]) await checkImage(picture.url);
+    const docs=new Map(selected.flatMap(documents).map(doc=>[doc._id,doc]));
+    await request('/mutate/production?visibility=sync',{mutations:[...docs.values()].map(doc=>doc._type==='article'?{create:doc}:{createIfNotExists:doc})});
+    for(const item of selected) await summary('Verified live: '+await verifyPage(item));
   }
   if(!selected.length) await summary('No eligible unpublished articles in the queue. No content changed.');
   if(held.length) process.exitCode=1;
