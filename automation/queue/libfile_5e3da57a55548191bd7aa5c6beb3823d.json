@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "editionRole": "space",
+  "topicKey": "spacex-starmind-astronomy-fcc-2026",
+  "slug": "orbital-data-centres-fcc-astronomy",
+  "title": "SpaceX’s orbital data-centre approval intensifies the fight to protect astronomy",
+  "subtitle": "A US decision has sharpened warnings about satellite interference. Astronomers say the number of objects matters as much as the brightness of each one.",
+  "author": "ATHENA",
+  "category": "World",
+  "publishedAt": "2026-12-02T06:22:02Z",
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "The European Southern Observatory has called for stronger international scrutiny of large satellite constellations after the United States authorised SpaceX’s proposed system of up to one million orbital data-centre satellites."
+    },
+    {
+      "style": "normal",
+      "text": "In a statement issued on 26 November, ESO said the Federal Communications Commission’s decision the previous day could affect observations far beyond the United States. Its concern is that infrastructure built to process data for users on Earth could make it harder to collect scientific data from the sky."
+    },
+    {
+      "style": "normal",
+      "text": "The FCC granted the application in part, deferred other elements and imposed conditions. The decision does not mean one million satellites have been built or launched. The number ultimately deployed, their design and the effectiveness of measures to limit interference remain open questions."
+    },
+    {
+      "style": "normal",
+      "text": "SpaceX argues that computing in orbit could use near-continuous solar energy and reduce environmental pressures associated with terrestrial data centres, in a written response it filed with the FCC in March. That is the company’s case for the project, rather than a demonstrated environmental balance for a fully operating constellation."
+    },
+    {
+      "style": "h2",
+      "text": "Why a faint satellite can still matter"
+    },
+    {
+      "style": "normal",
+      "text": "Astronomical cameras collect light from objects that may be far too faint for a person to see unaided. A satellite crossing a telescope’s field can reflect sunlight onto the detector, leaving a trail across the observation."
+    },
+    {
+      "style": "normal",
+      "text": "The problem is already visible in archive imagery. A photograph of the NGC 5353/4 galaxy group taken at Lowell Observatory in Arizona on 25 May 2019 shows trails from recently launched Starlink satellites. The image’s accompanying explanation warns that satellites are more densely grouped soon after launch and become dimmer as they reach their final orbits."
+    },
+    {
+      "style": "normal",
+      "text": "That makes it a documented example of interference, not a forecast of what every exposure will look like. Nor does an image of Starlink communications satellites show the proposed data-centre hardware."
+    },
+    {
+      "style": "normal",
+      "text": "In comments filed with the FCC on 23 March 2026, the American Astronomical Society argued that meeting a brightness target for individual satellites would not resolve the combined effects of a very large population. Its submission warns that objects invisible to the unaided eye can still interfere with professional observations."
+    },
+    {
+      "style": "normal",
+      "text": "The society also raises a different issue for infrared astronomy: computing equipment produces heat, which an orbiting system must radiate. Its concern is that thermal emissions could affect observations even if reflected visible light were reduced."
+    },
+    {
+      "style": "normal",
+      "text": "These are technical objections made in a regulatory proceeding. Their projections depend on the system being considered; they should not be described as measurements of a constellation already in operation."
+    },
+    {
+      "style": "h2",
+      "text": "The sky above a distant observatory"
+    },
+    {
+      "style": "normal",
+      "text": "ESO operates major observing facilities in Chile. Its response identifies faint galaxies, planets around other stars and potentially hazardous asteroids among the targets that could become harder to study as satellite interference grows."
+    },
+    {
+      "style": "normal",
+      "text": "The observatory says companies’ efforts to make individual satellites darker are useful but insufficient to settle the question of scale. It is also concerned about radio interference, the atmospheric effects of launches and reentries, and congestion in orbit. Each requires its own evidence and assessment; an optical photograph cannot establish all of them."
+    },
+    {
+      "style": "normal",
+      "text": "An ESO image from northern Chile offers another carefully bounded example. It combines a one-hour time-lapse sequence recorded on 15 October 2025, showing trails above the Extremely Large Telescope construction site at Cerro Armazones. ESO identifies most trails as satellites, with some aircraft also present."
+    },
+    {
+      "style": "normal",
+      "text": "Because it is a stack covering an hour, it does not represent a single instantaneous view. That qualification is essential when an image is used to explain the scale of activity above an observatory."
+    },
+    {
+      "style": "h2",
+      "text": "Who bears the consequences?"
+    },
+    {
+      "style": "normal",
+      "text": "The dispute places a national licensing decision alongside scientific work conducted across borders. ESO’s position is that activities with worldwide consequences need international mechanisms capable of assessing them."
+    },
+    {
+      "style": "normal",
+      "text": "The commercial proposition and the scientific objections also ask different questions. A system might be useful for computing while imposing costs on observation. Resolving that tension requires evidence about the actual design, expected deployment and enforceable limits, rather than assuming that either innovation or damage is inevitable."
+    },
+    {
+      "style": "normal",
+      "text": "For researchers and the public, the next meaningful tests are whether mitigation can be demonstrated, whether monitoring is transparent, and whether decisions account for cumulative effects. The night sky is both a place of discovery and the working environment through which that discovery becomes possible."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Trails_made_by_Starlink_satellites_%28iau-ann19035a%29.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trails_made_by_Starlink_satellites_(iau-ann19035a).jpg",
+    "caption": "Trails from recently launched Starlink communications satellites cross a Lowell Observatory image of the NGC 5353/4 galaxy group in Arizona in May 2019.",
+    "alt": "Bright diagonal satellite trails across a galaxy image",
+    "credit": "Victoria Girgis/Lowell Observatory",
+    "license": "CC BY 4.0"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Starlink_6_satellites.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starlink_6_satellites.jpg",
+      "caption": "A two-second exposure records Starlink communications satellites over Georgia, United States, in April 2020. These are not orbital data centres.",
+      "alt": "Short satellite streaks crossing a star field",
+      "credit": "Jud McCranie",
+      "license": "CC BY-SA 4.0",
+      "afterParagraph": 6
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Milky_Way_above_Paranal.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milky_Way_above_Paranal.jpg",
+      "caption": "The Milky Way above ESO’s Very Large Telescope at Paranal, Chile.",
+      "alt": "Milky Way above the telescope buildings at Paranal",
+      "credit": "ESO/S. Deiries",
+      "license": "CC BY 4.0",
+      "afterParagraph": 12
+    }
+  ],
+  "sourceLibraryId": "libfile_5e3da57a55548191bd7aa5c6beb3823d",
+  "approved": true,
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  }
+}
