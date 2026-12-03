@@ -31,3 +31,5 @@ test('IGO photo credits retain the intergovernmental licence on cover and inline
   }
 });
 
+
+test('nature can accompany the global story',()=>{const g={...make('global'),editionRole:'global'},n={...make('wildlife'),editionRole:'nature'};assert.deepEqual(select([n,g],[],now),[g,n]);});

@@ -42,7 +42,7 @@ export function select(items, existing, now = new Date()) {
   const unique = sorted.filter((i,n,a)=>a.findIndex(j=>j.sourceLibraryId===i.sourceLibraryId || j.slug===i.slug || j.topicKey===i.topicKey || norm(j.title)===norm(i.title))===n);
   if (existing.some(e=>e.publishedAt && day(e.publishedAt)===day(now))) return [];
   const today=unique.filter(i=>day(i.publishedAt)===day(now));
-  const global=today.filter(i=>i.editionRole==='global'), science=today.filter(i=>i.editionRole==='space' || i.editionRole==='climate');
+  const global=today.filter(i=>i.editionRole==='global'), science=today.filter(i=>['space','climate','nature'].includes(i.editionRole));
   return global.length===1 && science.length===1 ? [global[0],science[0]] : [];
 }
 
