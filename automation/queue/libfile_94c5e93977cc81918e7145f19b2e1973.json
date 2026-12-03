@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_94c5e93977cc81918e7145f19b2e1973",
+  "topicKey": "odisha-rescued-orangutans-origin",
+  "slug": "odisha-rescued-orangutans-origin",
+  "title": "Five rescued orangutans have been identified. Odisha still wants to know where they came from",
+  "subtitle": "Odisha says it needs evidence of the five infants’ origin before it will consider a transfer.",
+  "author": "ATHENA",
+  "publishedAt": "2026-12-03T13:30:00Z",
+  "editionRole": "nature",
+  "category": "World",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "Five young orangutans will remain in the eastern Indian state of Odisha even after a visiting Indonesian team identified them as belonging to the Sumatran species. The finding answers one question the animals’ keepers have faced since September. It does not establish where these particular infants were taken from, who moved them or how they reached a forest near the West Bengal border."
+    },
+    {
+      "style": "normal",
+      "text": "Odisha’s forest minister, Ganesh Ram Singhkhuntia, told The New Indian Express that a country seeking their return would have to provide evidence of their origin. The state had received no claim establishing that the animals were transported from a particular country’s territory, he said in comments published on December 2. For now, the five remain in the care of Nandankanan Zoological Park near Bhubaneswar."
+    },
+    {
+      "style": "normal",
+      "text": "The case began on September 8, when local forestry staff found the animals in Balasore district. Indonesia’s Ministry of Forestry said two days later that initial information put their ages at about one to one and a half years. That was an estimate at rescue, not a finding about where they had spent the preceding months. The place where officials found the infants is the end of the known journey; it does not identify its beginning."
+    },
+    {
+      "style": "normal",
+      "text": "Indonesia said in September that it wanted to establish the animals’ origins and pursue their return. Its five-member technical delegation subsequently visited the quarantine facility at Nandankanan. Staff briefed the visitors on veterinary care, housing, nutrition and how the infants’ health was being monitored. Odisha’s chief wildlife official, P. K. Jha, told The Indian Express that repatriation was not decided during that visit."
+    },
+    {
+      "style": "normal",
+      "text": "That distinction matters for the animals themselves. Keepers have had to make decisions every day about feeding and monitoring five infants while authorities in two countries work on a question that takes longer to answer. A visit by specialists can help the keepers assess those arrangements without amounting to an agreement about who will take custody next. Nor does a proposed return to Indonesia establish that the animals could be released into the wild."
+    },
+    {
+      "style": "normal",
+      "text": "For investigators, identifying the species gives the inquiry a firmer starting point. It does not identify a seller, establish a border crossing or show whether all five animals followed the same route. For the public, the next meaningful developments will be evidence tracing the infants’ movements and a custody decision that explains what will happen to them. Until then, the clearest answer to where the five are going is the one Odisha has given: they are staying at Nandankanan."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Young_orang_utan.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_orang_utan.JPG",
+    "alt": "Archive: A young orangutan at Bukit Lawang in North Sumatra in May 2007. This is not one of the five rescued infants.",
+    "caption": "Archive: A young orangutan at Bukit Lawang in North Sumatra in May 2007. This is not one of the five rescued infants.",
+    "credit": "Michaël Catanzariti",
+    "license": "CC BY-SA 3.0"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Nandan_Kanan_National_Park%2COdisha.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandan_Kanan_National_Park%2COdisha.jpg",
+      "alt": "Archive: The entrance to Nandankanan Zoological Park in Odisha in February 2011. The rescued infants are being cared for at the park.",
+      "caption": "Archive: The entrance to Nandankanan Zoological Park in Odisha in February 2011. The rescued infants are being cared for at the park.",
+      "credit": "Aditya Mahar",
+      "license": "CC BY-SA 3.0",
+      "afterParagraph": 1
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Gunung_Leuser_%26_Orang_Utans_%2835997160551%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gunung_Leuser_%26_Orang_Utans_%2835997160551%29.jpg",
+      "alt": "Archive: Gunung Leuser National Park in North Sumatra, Indonesia, in July 2017. This habitat photograph does not establish where the rescued animals came from.",
+      "caption": "Archive: Gunung Leuser National Park in North Sumatra, Indonesia, in July 2017. This habitat photograph does not establish where the rescued animals came from.",
+      "credit": "Dennis Keller",
+      "license": "CC BY 2.0",
+      "afterParagraph": 3
+    }
+  ]
+}
