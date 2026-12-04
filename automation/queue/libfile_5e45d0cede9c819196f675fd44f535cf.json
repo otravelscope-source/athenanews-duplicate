@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_5e45d0cede9c819196f675fd44f535cf",
+  "editionRole": "space",
+  "slug": "europa-clipper-earth-flyby-2026",
+  "topicKey": "europa-clipper-earth-flyby-2026",
+  "title": "Europa Clipper passes Earth on its way to Jupiter’s ocean moon",
+  "subtitle": "The flyby gives NASA's spacecraft a boost towards Europa and a chance to test its instruments on a familiar planet before studying a potentially habitable world.",
+  "author": "ATHENA",
+  "category": "World",
+  "publishedAt": "2026-12-04T16:03:23.495Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "NASA's Europa Clipper swept past Earth on 3 December on its journey to Jupiter, NASA confirmed, completing a close return to the planet that launched it more than two years ago."
+    },
+    {
+      "style": "normal",
+      "text": "The spacecraft passed over the Atlantic west of Equatorial Guinea at a distance of about 3,200 kilometres, according to the report. Its destination is Europa, an ice-covered moon where scientists want to establish whether an ocean beneath the surface could offer conditions suitable for life."
+    },
+    {
+      "style": "normal",
+      "text": "The encounter is a transport manoeuvre with a scientific purpose. NASA planned to use Earth's gravity to redirect and accelerate the spacecraft while using the familiar planet to check how its instruments perform. The mission is scheduled to reach Jupiter in April 2030."
+    },
+    {
+      "style": "normal",
+      "text": "NASA's advance briefing placed closest approach at 20:14 UTC on 3 December, or 23:14 in Kampala. That was the scheduled time; the available post-flyby report does not provide a complete engineering assessment of every system. Passing Earth should not be confused with confirmation that all instrument checks have finished successfully."
+    },
+    {
+      "style": "h2",
+      "text": "Why come back to Earth?"
+    },
+    {
+      "style": "normal",
+      "text": "A journey to the outer Solar System is not simply a matter of pointing a rocket at Jupiter. A spacecraft must gain the right speed and direction while conserving propellant for the work ahead."
+    },
+    {
+      "style": "normal",
+      "text": "Europa Clipper's route uses planetary encounters to reshape its trajectory. NASA says its March 2025 encounter with Mars slowed it relative to the Sun and helped set up this return. The Earth encounter provides the subsequent boost towards Jupiter. Gravity assists change a spacecraft's motion through its encounter with a moving planet; their effect depends on the approach and departure geometry."
+    },
+    {
+      "style": "normal",
+      "text": "The December pass also makes Earth a useful reference target. Before the encounter, NASA said all nine science instruments would take part in observations. Measurements of a comparatively well-understood world can help teams interpret what their instruments later detect around a much less familiar moon."
+    },
+    {
+      "style": "h2",
+      "text": "Looking for conditions that could support life"
+    },
+    {
+      "style": "normal",
+      "text": "Europa Clipper is not designed to announce the detection of living organisms. NASA describes its objective as assessing habitability: whether environments beneath Europa's surface could support life."
+    },
+    {
+      "style": "normal",
+      "text": "That distinction matters. Evidence of water would not, on its own, demonstrate biology. Researchers also need to understand the availability of chemical ingredients and energy, and how the moon's surface and interior interact."
+    },
+    {
+      "style": "normal",
+      "text": "The instruments address different parts of that problem. Radar will probe the ice, while magnetic measurements will help investigate the concealed ocean. Cameras and spectrometers will examine surface features and composition. Thermal measurements can identify relatively warm areas, and other instruments will analyse particles and gases around the moon."
+    },
+    {
+      "style": "normal",
+      "text": "Together, these observations can constrain explanations that any single instrument would leave uncertain. A surface feature, for example, needs to be considered alongside evidence about its composition and the conditions beneath it. The mission's value will lie in building a consistent picture from several kinds of measurement, rather than treating one unusual signal as proof of life."
+    },
+    {
+      "style": "h2",
+      "text": "Built for a hostile destination"
+    },
+    {
+      "style": "normal",
+      "text": "NASA plans for the spacecraft to orbit Jupiter and make nearly 50 close passes of Europa, some as low as 25 kilometres above the surface. Successive encounters will examine different areas, allowing the team to investigate much of the moon without placing the spacecraft in continuous orbit around it."
+    },
+    {
+      "style": "normal",
+      "text": "Europa lies within Jupiter's intense radiation environment. The spacecraft's electronics sit inside a protective vault designed to slow radiation damage. Far from the Sun, its large solar arrays are also essential: with both deployed, the spacecraft spans more than 30 metres."
+    },
+    {
+      "style": "normal",
+      "text": "The hardware underwent extensive preparation before launch. NASA reported in March 2024 that thermal-vacuum testing at its Jet Propulsion Laboratory lasted 16 days. Engineers used powerful lamps to simulate heating near the Sun, then reduced the light and cooled the chamber to reproduce conditions farther away. Around 500 temperature sensors monitored the spacecraft."
+    },
+    {
+      "style": "normal",
+      "text": "Other tests exposed it to vibration, shock and noise, checking that components could withstand launch and operate together. Those ground trials did not remove every risk from a multiyear mission. They established a basis for the continuing checks that accompany its flight."
+    },
+    {
+      "style": "normal",
+      "text": "The next major destination remains Jupiter, not Europa's surface. Clipper will neither land nor drill through the ice. Its task is to gather the measurements needed to understand the moon's structure and potential to sustain life, and to sharpen the questions a later mission might pursue."
+    },
+    {
+      "style": "normal",
+      "text": "For now, the important distinction is between a completed passage past Earth, the ongoing assessment of the spacecraft, and the discoveries still years ahead. The flyby advances the journey; the case for a habitable ocean must be built from evidence collected at Europa."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Europa_Clipper_in_TVAC_25_Space_Simulator.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europa_Clipper_in_TVAC_25_Space_Simulator.jpg",
+    "credit": "Ryan Lannom / NASA/JPL-Caltech",
+    "alt": "Archive: Europa Clipper in JPL's 25-Foot Space Simulator in California on 22 February 2024, before launch. This is a ground-test photograph, not an image of the Earth flyby.",
+    "caption": "Archive: Europa Clipper in JPL's 25-Foot Space Simulator in California on 22 February 2024, before launch. This is a ground-test photograph, not an image of the Earth flyby.",
+    "license": "Public domain"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Europa_Clipper_High_Gain_Antenna_Install_%28KSC-20240617-PH-KLS01_0034%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europa_Clipper_High_Gain_Antenna_Install_(KSC-20240617-PH-KLS01_0034).jpg",
+      "credit": "Kim Shiflett / NASA",
+      "alt": "Archive: Work on Europa Clipper's high-gain antenna at Kennedy Space Center in Florida on 17 June 2024, during preparations for launch.",
+      "caption": "Archive: Work on Europa Clipper's high-gain antenna at Kennedy Space Center in Florida on 17 June 2024, during preparations for launch.",
+      "license": "Public domain",
+      "afterParagraph": 7
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Europa_Clipper_Spacecraft_Unboxing_%28KSC-20240528-PH-KLS01_0005%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europa_Clipper_Spacecraft_Unboxing_(KSC-20240528-PH-KLS01_0005).jpg",
+      "credit": "Kim Shiflett / NASA",
+      "alt": "Archive: Europa Clipper is unpacked at Kennedy Space Center in Florida on 28 May 2024 ahead of its launch later that year.",
+      "caption": "Archive: Europa Clipper is unpacked at Kennedy Space Center in Florida on 28 May 2024 ahead of its launch later that year.",
+      "license": "Public domain",
+      "afterParagraph": 14
+    }
+  ]
+}
