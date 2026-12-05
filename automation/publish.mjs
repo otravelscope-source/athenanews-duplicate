@@ -122,6 +122,8 @@ export async function main() {
     await summary('Verified image update: '+await verifyPage(item));
     return;
   }
+  // A complete edition may be staged early; the Kampala 09:00 release is 06:00 UTC.
+  if (new Date().getUTCHours() < 6) { await summary('Edition staged for 09:00 Kampala. No public article changed.'); return; }
   const items=[], held=[];
   for(const file of (await readdir('automation/queue')).filter(f=>f.endsWith('.json'))) {
     try {const item=JSON.parse(await readFile('automation/queue/'+file,'utf8')); if(existing.some(e=>e.sourceLibraryId===item.sourceLibraryId || e.slug===item.slug || norm(e.title||'')===norm(item.title||''))) continue; items.push(validate(item));}
