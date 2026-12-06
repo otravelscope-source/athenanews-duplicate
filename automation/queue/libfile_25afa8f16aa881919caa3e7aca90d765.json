@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_25afa8f16aa881919caa3e7aca90d765",
+  "editionRole": "space",
+  "topicKey": "pds-70-water-planet-formation",
+  "slug": "how-water-reaches-a-planet-forming-disk",
+  "title": "Before there is a rocky planet, where does its water come from?",
+  "subtitle": "What two giant planets and a trace of water tell us about the worlds taking shape around PDS 70.",
+  "author": "ATHENA Editorial Desk",
+  "category": "World",
+  "publishedAt": "2026-12-06T09:00:00+03:00",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "Around a young star called PDS 70, astronomers can distinguish two giant planets and a disk of material from which other worlds might grow. Yet one of the most revealing observations concerns something far smaller. In July 2023, an international team reported the chemical signature of water vapour close to the star, in the region where a rocky planet could take shape."
+    },
+    {
+      "style": "normal",
+      "text": "A star and its planets begin with the same reservoir of gas and dust. As gravity draws material towards the centre of a collapsing cloud, some settles into a rotating disk. The central star grows by drawing in material; farther out, dust grains can stick together and grow into larger bodies. Much of the material never becomes a planet. Radiation and winds from the young star help disperse the disk, placing a limit on the time available to build worlds."
+    },
+    {
+      "style": "normal",
+      "text": "PDS 70 lets astronomers examine several stages of that process in one place. About 370 light-years away, it is cooler than the Sun and was estimated to be 5.4 million years old at the time of the study. Two known gas giants occupy a gap between the inner and outer parts of its disk. Webb’s Mid-Infrared Instrument detected water within about 160 million kilometres of the star. For scale, Earth orbits the Sun at about 150 million kilometres. Similar distances do not imply identical temperatures or an Earth-like world."
+    },
+    {
+      "style": "normal",
+      "text": "Webb did not take a photograph of water. Its instrument separated infrared light by wavelength. Water molecules emit light at a distinctive set of wavelengths, and it was that pattern researchers identified. They also reported silicates, minerals that can contribute to rocky bodies. They had not detected a rocky planet in that inner disk."
+    },
+    {
+      "style": "normal",
+      "text": "The observation matters because it bears on a question about our own beginnings: must a rocky planet acquire water later from incoming bodies, or can some water already be present among its building materials? At PDS 70 the second route is possible. That does not establish how Earth acquired its oceans, or whether a future planet there would retain any water. What the telescope caught was an ingredient, still in the workshop."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/PDS_70.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PDS_70.jpg",
+    "license": "CC BY 4.0",
+    "caption": "The SPHERE instrument on the Very Large Telescope captured the forming planet PDS 70b. This observation is distinct from Webb’s detection of water vapour.",
+    "alt": "The SPHERE instrument on the Very Large Telescope captured the forming planet PDS 70b. This observation is distinct from Webb’s detection of water vapour.",
+    "credit": "ESO/A. Müller et al."
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/A_planet_and_its_Trojan_orbiting_a_star_in_the_PDS_70_system_%28annotated%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_planet_and_its_Trojan_orbiting_a_star_in_the_PDS_70_system_%28annotated%29.jpg",
+      "license": "CC BY 4.0",
+      "caption": "An annotated ALMA observation released in 2023 shows the PDS 70 system. It maps material around the star; it is not an image of water.",
+      "alt": "An annotated ALMA observation released in 2023 shows the PDS 70 system. It maps material around the star; it is not an image of water.",
+      "credit": "ALMA (ESO/NAOJ/NRAO)/Balsalobre-Ruza et al.",
+      "afterParagraph": 1
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/PDS_70_closeup_-_eso2111a.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PDS_70_closeup_-_eso2111a.jpg",
+      "license": "CC BY 4.0",
+      "caption": "Wide and close-up ALMA views released in 2021 show the disk around the young planet PDS 70c.",
+      "alt": "Wide and close-up ALMA views released in 2021 show the disk around the young planet PDS 70c.",
+      "credit": "ALMA (ESO/NAOJ/NRAO)/Benisty et al.",
+      "afterParagraph": 3
+    }
+  ]
+}

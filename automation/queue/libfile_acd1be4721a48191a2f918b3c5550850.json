@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_acd1be4721a48191a2f918b3c5550850",
+  "editionRole": "global",
+  "topicKey": "sixteen-days-shelter-access-funding",
+  "slug": "after-the-campaign-can-a-woman-find-a-shelter-bed",
+  "title": "When the campaign against violence ends, can a woman still find a bed?",
+  "subtitle": "Shelter closures show what funding cuts mean beyond the annual campaign against violence.",
+  "author": "ATHENA Editorial Desk",
+  "category": "Justice",
+  "publishedAt": "2026-12-06T09:00:00+03:00",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "One organisation that answered a UN Women survey in the Americas and the Caribbean had operated three shelters for survivors of violence. After funding cuts, it closed one. The survey does not identify the shelter or say where the women who would have used it went. What it records is a concrete loss: one fewer place to spend the night."
+    },
+    {
+      "style": "normal",
+      "text": "As the annual 16 Days of Activism approaches its close on 10 December, that account offers a way to judge the promises made during the campaign. A shelter can remain listed in a government directory long after it loses the staff or beds to admit someone. A referral counts as help delivered only if the woman can reach the service and someone is there to receive her."
+    },
+    {
+      "style": "normal",
+      "text": "In its 2025 report on funding cuts, UN Women found that 40.5 per cent of responding organisations reported reducing services for women and girls. Some cut the hours of psychologists or legal specialists. Others closed safe spaces. Asked about the broader consequences, 82 per cent reported a high or severe impact on access to safe accommodation. These were organisations describing conditions they saw. The figures do not mean that 82 per cent of shelters worldwide closed."
+    },
+    {
+      "style": "normal",
+      "text": "A separate measure gives a sense of the need. In estimates published in November 2025, the World Health Organization and UN partners put the number of women who had experienced partner or sexual violence in their lifetimes at about 840 million. An estimated 316 million women aged 15 or older had experienced physical or sexual violence by an intimate partner in the preceding 12 months. The second figure refers to a narrower category and a shorter period; it cannot be added to the first."
+    },
+    {
+      "style": "normal",
+      "text": "For a local authority reporting its progress, the most useful accounting would follow a woman’s route through the system. Does the helpline answer outside office hours? Can a mother bring her children to the accommodation offered? If the first shelter is full, does anyone check that the second has space before asking her to travel? These are questions a budget announcement alone cannot settle."
+    },
+    {
+      "style": "normal",
+      "text": "When the campaign ends, the clearest evidence of a promise kept may be the least visible: a staffed service able to open its door that night."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Bellas_Artes-_International_Day_for_the_Elimination_of_Violence_against_Women_2019.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bellas_Artes-_International_Day_for_the_Elimination_of_Violence_against_Women_2019.jpg",
+    "license": "CC BY-SA 4.0",
+    "caption": "Archive: a demonstration outside the Palacio de Bellas Artes in Mexico City on 25 November 2019.",
+    "alt": "a demonstration outside the Palacio de Bellas Artes in Mexico City on 25 November 2019.",
+    "credit": "Thayne Tuason"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Mujeres_marchan_conmemorando_el_25_de_noviembre.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mujeres_marchan_conmemorando_el_25_de_noviembre.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Archive: a march in Peru on 25 November 2022 marked the International Day for the Elimination of Violence against Women.",
+      "alt": "a march in Peru on 25 November 2022 marked the International Day for the Elimination of Violence against Women.",
+      "credit": "Connie France",
+      "afterParagraph": 1
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Marcha_25N_Mujeres_y_diversidades_contra_la_violencia_en_Lima_25.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcha_25N_Mujeres_y_diversidades_contra_la_violencia_en_Lima_25.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Archive: a march against violence in Lima, Peru, on 25 November 2023. The photograph documents the campaign, not the shelter in the survey.",
+      "alt": "a march against violence in Lima, Peru, on 25 November 2023. The photograph documents the campaign, not the shelter in the survey.",
+      "credit": "Candy Sotomayor",
+      "afterParagraph": 3
+    }
+  ]
+}
