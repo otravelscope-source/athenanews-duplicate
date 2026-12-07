@@ -10,7 +10,9 @@ on:
     branches: [main]
     paths: ['automation/**', '.github/workflows/athena-publish.yml']
   schedule:
-    - cron: '0 6,12,18 * * *'
+    # One Kampala edition; retries are idempotent if already published.
+    - cron: '0,12,37 6 * * *'
+    - cron: '17 7,12,18 * * *'
 permissions:
   contents: read
 concurrency:
