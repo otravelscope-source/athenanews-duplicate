@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_fde3_f-eab39619640081919e07acd3fc451819_d4bb33415c08819194f8ee338cc0afcd",
+  "editionRole": "space",
+  "topicKey": "roman-space-telescope-first-images-december-2026",
+  "slug": "beyond-the-first-images-nasa-roman-space-telescope",
+  "title": "Beyond the first images: what NASA's Roman telescope could reveal about the universe",
+  "subtitle": "Seven debut views demonstrate the observatory's ability to capture immense cosmic landscapes and help astronomers investigate the unseen forces shaping them.",
+  "author": "ATHENA",
+  "category": "World",
+  "publishedAt": "2026-12-09T09:00:00+03:00",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "NASA's Nancy Grace Roman Space Telescope has offered its first public glimpse of the cosmos, revealing seven views on 7 December at the American Geophysical Union meeting in San Francisco. The images are an early demonstration of the observatory's capabilities, rather than the conclusion of its scientific mission."
+    },
+    {
+      "style": "normal",
+      "text": "Roman launched on 30 August and travelled towards a region of space roughly 1.5 million kilometres from Earth, near the second Sun-Earth Lagrange point. Its large field of view allows scientists to photograph extensive regions of the sky while retaining fine detail. This is a different approach from focusing exclusively on small regions of particular interest."
+    },
+    {
+      "style": "h2",
+      "text": "Seeing the larger picture"
+    },
+    {
+      "style": "normal",
+      "text": "Among the first targets was the Orion Nebula, a region where stars and planetary systems form. Roman's infrared observations allow astronomers to investigate features that are difficult to see in visible light alone. By looking across a broad star-forming region, researchers can examine young stars in relation to the clouds and surrounding material from which they emerge."
+    },
+    {
+      "style": "normal",
+      "text": "Another target was the galaxy Fornax A, also known as NGC 1316, and its neighbour NGC 1317, approximately 65 million light-years away. Roman's broad view makes it possible to investigate structures around galaxies alongside the galaxies themselves. Rather than treating a single object in isolation, researchers can study its cosmic surroundings."
+    },
+    {
+      "style": "normal",
+      "text": "The Wide Field Instrument is central to the telescope's survey strategy. Multiple observations can be assembled into mosaics that reveal a large region at once. The European Space Agency said the largest of the first images contains more than ten billion pixels. The size of these datasets also illustrates the computational challenge that accompanies modern astronomy: collecting images is only the beginning of interpreting them."
+    },
+    {
+      "style": "h2",
+      "text": "Investigating an invisible universe"
+    },
+    {
+      "style": "normal",
+      "text": "One of Roman's principal scientific aims is to investigate dark energy, the name given to the phenomenon associated with the accelerating expansion of the universe, and dark matter, whose gravitational influence is evident even though its nature remains unknown. Astronomers hope that observing large populations of galaxies will help constrain explanations for how cosmic structures developed over time."
+    },
+    {
+      "style": "normal",
+      "text": "The observatory will also investigate planets beyond our solar system. Its surveys can use gravitational microlensing, in which the gravity of an intervening object temporarily magnifies light from a more distant star, to identify signs of planets. Roman also carries a coronagraph technology demonstration intended to help researchers develop methods of suppressing bright starlight so faint nearby objects can be studied. Demonstrating this technology is not the same as establishing that an alien planet supports life."
+    },
+    {
+      "style": "normal",
+      "text": "The telescope is named after Nancy Grace Roman, NASA's first chief of astronomy, whose work helped establish the foundations for space-based observatories. Her namesake now enters a new chapter of scientific exploration, complementing the more targeted observations of telescopes such as Hubble and James Webb."
+    },
+    {
+      "style": "normal",
+      "text": "The significance of Roman's debut is therefore not simply that the images are beautiful. It is that a telescope designed to observe the universe on a grand scale is beginning to show the kind of evidence astronomers can gather. Answering the deeper questions about how galaxies formed, how common planets are and what drives cosmic expansion will require further observations and careful analysis."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Narrated_Tour_of_Orion_%281532461%29.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narrated_Tour_of_Orion_%281532461%29.jpg",
+    "license": "Public domain",
+    "credit": "NASA, STScI, Caltech/IPAC; Joseph DePasquale, Alyssa Pagan, Robert Hurt, Dario Fadda and Maxime Rizzo",
+    "caption": "The Orion Nebula as observed by the Nancy Grace Roman Space Telescope, from the first images released on 7 December 2026.",
+    "alt": "The Orion Nebula as observed by the Nancy Grace Roman Space Telescope, from the first images released on 7 December 2026."
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Optical_Telescope_Assembly_for_the_Roman_Space_Telescope.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Optical_Telescope_Assembly_for_the_Roman_Space_Telescope.jpg",
+      "license": "Public domain",
+      "credit": "NASA/Chris Gunn",
+      "caption": "Archive: Roman's optical telescope assembly at NASA's Goddard Space Flight Center before launch.",
+      "alt": "Archive: Roman's optical telescope assembly at NASA's Goddard Space Flight Center before launch.",
+      "afterParagraph": 2
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Roman_Space_Telescope_primary_mirror.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roman_Space_Telescope_primary_mirror.jpg",
+      "license": "Public domain",
+      "credit": "NASA/Chris Gunn",
+      "caption": "Archive: Optical engineer Bente Eegholm inspects Roman's primary mirror before the mission launched.",
+      "alt": "Archive: Optical engineer Bente Eegholm inspects Roman's primary mirror before the mission launched.",
+      "afterParagraph": 6
+    }
+  ]
+}
