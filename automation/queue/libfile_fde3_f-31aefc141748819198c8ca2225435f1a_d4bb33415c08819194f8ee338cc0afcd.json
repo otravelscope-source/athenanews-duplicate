@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_fde3_f-31aefc141748819198c8ca2225435f1a_d4bb33415c08819194f8ee338cc0afcd",
+  "editionRole": "space",
+  "topicKey": "chandra-mg-b2016-112-black-hole-pair-2026-12-09",
+  "slug": "chandra-record-black-hole-pair-ancient-universe",
+  "title": "Two giants in the ancient universe: the extraordinary black hole pair astronomers have confirmed",
+  "subtitle": "NASA's Chandra X-ray Observatory has helped scientists identify an exceptionally close pair of supermassive black holes in a distant galaxy system, offering a rare view of how cosmic giants may grow.",
+  "author": "ATHENA",
+  "category": "World",
+  "publishedAt": "2026-12-10T09:00:00+03:00",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "Astronomers using NASA's Chandra X-ray Observatory have confirmed the presence of two supermassive black holes separated by approximately 570 light-years in a distant system called MG B2016+112. The finding, announced on 9 December, provides evidence of the closest confirmed pair of its kind from an era when the universe was around two billion years old."
+    },
+    {
+      "style": "normal",
+      "text": "That separation is enormous by human standards. Light takes centuries to travel from one black hole to the other. In the context of galaxies, however, it places the two objects unusually close together. The system offers a glimpse into a period of cosmic history when galaxies and their central black holes were still developing."
+    },
+    {
+      "style": "h2",
+      "text": "A telescope within the universe"
+    },
+    {
+      "style": "normal",
+      "text": "The observation depended on a phenomenon known as gravitational lensing. When light from a distant object passes near a massive foreground object, the foreground object's gravity bends its path. Under suitable conditions, this can magnify the background source and make structures that would otherwise be difficult to distinguish more accessible to astronomers."
+    },
+    {
+      "style": "normal",
+      "text": "In this case, the lens helped researchers examine the X-ray emission from MG B2016+112. Earlier Chandra observations published in 2021 had identified two potential X-ray sources. The question was whether the second was itself a black hole or emission associated with a jet from the first. Deeper observations allowed the researchers to distinguish between the explanations. The new analysis supports a second actively feeding supermassive black hole hidden behind gas."
+    },
+    {
+      "style": "normal",
+      "text": "Black holes do not themselves shine in the ordinary sense. Material falling towards one can heat up and release radiation before crossing the event horizon. X-ray telescopes are particularly valuable because they can study some of the energetic processes occurring near these otherwise invisible objects. Combining observations at different wavelengths helps scientists assess how the radiation is produced."
+    },
+    {
+      "style": "h2",
+      "text": "What happens when galaxies meet?"
+    },
+    {
+      "style": "normal",
+      "text": "Many large galaxies contain a supermassive black hole at their centre. When galaxies merge, their central black holes can be brought into the same region. Interactions with surrounding stars and gas may gradually alter their orbits, although the details depend on the environment and the evolution of the system."
+    },
+    {
+      "style": "normal",
+      "text": "If the separation continues to decrease, the two black holes could eventually become a much tighter pair and produce gravitational waves as they orbit. A merger is one possible later outcome of such evolution. The new observation is not a detection of gravitational waves from this particular system, and it does not show when or whether a merger has occurred since the light we now see was emitted."
+    },
+    {
+      "style": "h2",
+      "text": "Looking back in time"
+    },
+    {
+      "style": "normal",
+      "text": "The importance of MG B2016+112 lies in the unusually early stage of cosmic history that astronomers can investigate. Because the light has travelled for billions of years, the observation is a record of the system's distant past rather than a view of its present state."
+    },
+    {
+      "style": "normal",
+      "text": "Researchers hope that identifying more systems like this will help establish how frequently supermassive black holes form pairs and how their growth relates to the assembly of galaxies. Each new observation adds evidence to a question that cannot be answered by one object alone: how did the enormous black holes we see throughout the universe come to exist?"
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NASA%27s_Chandra_Confirms_Record-Breaking_Black_Hole_Pair_%28Illustration_of_MG_B2016%2B112%2C_Labeled%29.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA%27s_Chandra_Confirms_Record-Breaking_Black_Hole_Pair_%28Illustration_of_MG_B2016%2B112%2C_Labeled%29.jpg",
+    "license": "Public domain",
+    "credit": "NASA/CXC/SAO/M. Weiss",
+    "caption": "Artist's illustration of the two supermassive black holes in MG B2016+112, released on 9 December 2026.",
+    "alt": "Artist's illustration of the two supermassive black holes in MG B2016+112, released on 9 December 2026."
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/NASA%27s_Chandra_Confirms_Record-Breaking_Black_Hole_Pair_%28MG_B2016%2B112_Composite%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA%27s_Chandra_Confirms_Record-Breaking_Black_Hole_Pair_%28MG_B2016%2B112_Composite%29.jpg",
+      "license": "Public domain",
+      "credit": "X-ray: NASA/CXC; infrared: NASA/ESA/STScI/University of Arizona; image processing: NASA/CXC/SAO",
+      "caption": "Composite of Chandra X-ray and Hubble infrared observations of MG B2016+112, released on 9 December 2026.",
+      "alt": "Composite of Chandra X-ray and Hubble infrared observations of MG B2016+112, released on 9 December 2026.",
+      "afterParagraph": 3
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/NASA%27s_Chandra_Confirms_Record-Breaking_Black_Hole_Pair_%28MG_B2016%2B112_Infrared%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA%27s_Chandra_Confirms_Record-Breaking_Black_Hole_Pair_%28MG_B2016%2B112_Infrared%29.jpg",
+      "license": "Public domain",
+      "credit": "NASA/ESA/STScI/University of Arizona; image processing: NASA/CXC/SAO",
+      "caption": "Hubble infrared view of the gravitationally lensed system MG B2016+112, released on 9 December 2026.",
+      "alt": "Hubble infrared view of the gravitationally lensed system MG B2016+112, released on 9 December 2026.",
+      "afterParagraph": 7
+    }
+  ]
+}

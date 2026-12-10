@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_fde3_f-032886fc9f4c8191b1587d28c15d5f1a_d4bb33415c08819194f8ee338cc0afcd",
+  "editionRole": "global",
+  "topicKey": "somalia-2027-humanitarian-appeal-child-malnutrition-december-8",
+  "slug": "somalia-child-hunger-acute-malnutrition-aid-cuts",
+  "title": "Nearly two million Somali children face acute malnutrition as aid dwindles",
+  "subtitle": "A new United Nations warning places Somalia among the largest humanitarian appeals for 2027 as funding cuts threaten the services that keep children alive.",
+  "author": "ATHENA",
+  "category": "Children",
+  "publishedAt": "2026-12-10T09:00:00+03:00",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "Somalia is seeking $1.4 billion in humanitarian assistance for 2027, as the country confronts the combined pressures of hunger, conflict, displacement and a sharp contraction in international aid. Speaking from Mogadishu on 8 December, Gemma Connell of the United Nations Office for the Coordination of Humanitarian Affairs warned that the consequences of reduced funding were becoming increasingly severe. Somalia has returned to the ten largest humanitarian appeals for the coming year."
+    },
+    {
+      "style": "normal",
+      "text": "The warning follows a United Nations briefing on 4 December in which the World Health Organization described an overlapping emergency of flooding and disease. Approximately 5.4 million people were projected to face crisis levels of food insecurity or worse, while around 1.9 million children under five were expected to need treatment for acute malnutrition by the middle of 2027. These are projections of need rather than a count of children who have already received a diagnosis or treatment."
+    },
+    {
+      "style": "h2",
+      "text": "When a clinic closes"
+    },
+    {
+      "style": "normal",
+      "text": "The World Food Programme estimates that more than 430,000 children face severe acute malnutrition. This is the most dangerous form of acute malnutrition and requires timely care. Hunger can weaken a child's ability to fight infection; illness can then make it harder for the child to absorb nutrients. For families without transport or nearby medical services, this cycle can become harder to interrupt."
+    },
+    {
+      "style": "normal",
+      "text": "Humanitarian funding is not simply a matter of purchasing food. It supports the health workers who screen children, the facilities that treat complications, the supply chains that deliver therapeutic foods and the transport that connects isolated communities to care. The closure of a facility can therefore leave a gap that another food distribution alone cannot fill."
+    },
+    {
+      "style": "h2",
+      "text": "Different disasters, the same insecurity"
+    },
+    {
+      "style": "normal",
+      "text": "The WHO briefing described contrasting pressures across Somalia. Drought in the north has constrained access to food, while displacement and insecurity in the south have made it difficult for families to obtain supplies. Flooding can damage infrastructure and increase exposure to waterborne illness, even as households are still recovering from earlier dry periods."
+    },
+    {
+      "style": "normal",
+      "text": "The World Food Programme has warned of a risk of famine among displaced communities in Baidoa under a worst-case scenario. A risk of famine is not a declaration that famine is already occurring. It is a warning that particular conditions could produce extreme outcomes if assistance and other protective measures fail."
+    },
+    {
+      "style": "h2",
+      "text": "The next test of the appeal"
+    },
+    {
+      "style": "normal",
+      "text": "The 2027 funding request represents an assessment of the resources needed, not a promise that those resources will arrive. For parents, the meaningful test will be whether local treatment facilities remain open, whether essential medicines and therapeutic foods are available and whether families can reach them safely. For donors and humanitarian agencies, the challenge is to track the delivery of aid as carefully as the commitments made to finance it."
+    },
+    {
+      "style": "normal",
+      "text": "Somalia's children cannot choose the circumstances in which they grow up. Their prospects increasingly depend on whether the systems intended to protect them can withstand a crisis that has outlasted the funding available to respond to it."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/2015_05_Food_Distribution-6_%2819275427619%29.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_05_Food_Distribution-6_%2819275427619%29.jpg",
+    "license": "CC0",
+    "credit": "AMISOM Public Information",
+    "caption": "Archive: children at the AMISOM hospital during a food distribution in Mogadishu, Somalia, on 5 July 2015. Not a photograph of the current emergency.",
+    "alt": "Archive: children at the AMISOM hospital during a food distribution in Mogadishu, Somalia, on 5 July 2015. Not a photograph of the current emergency."
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/An_MSF_health_worker_examines_a_malnourished_child.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_MSF_health_worker_examines_a_malnourished_child.jpg",
+      "license": "CC BY 3.0",
+      "credit": "Cate Turton/Department for International Development",
+      "caption": "Archive: a health worker screens a child at Dolo Ado refugee camp in Ethiopia, near Somalia, in 2011.",
+      "alt": "Archive: a health worker screens a child at Dolo Ado refugee camp in Ethiopia, near Somalia, in 2011.",
+      "afterParagraph": 3
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/2016_29_Beletweyne_Food_Distribution-12_%2827299219306%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_29_Beletweyne_Food_Distribution-12_%2827299219306%29.jpg",
+      "license": "CC0",
+      "credit": "Tobin Jones/AMISOM Public Information",
+      "caption": "Archive: a woman at a food distribution site near Beletweyne, Somalia, after flooding on 29 May 2016.",
+      "alt": "Archive: a woman at a food distribution site near Beletweyne, Somalia, after flooding on 29 May 2016.",
+      "afterParagraph": 7
+    }
+  ]
+}
