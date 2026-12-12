@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_fde3_f-7f7e984d2cac81918a5a98b491fdb2c2_d4bb33415c08819194f8ee338cc0afcd",
+  "editionRole": "space",
+  "topicKey": "voyager-1-engineering-telemetry-recovery-2026-12-08",
+  "slug": "voyager-1-engineering-data-restored-science-paused",
+  "title": "Voyager 1 sends engineering data again as NASA keeps science transmissions paused",
+  "subtitle": "Engineers restored telemetry from the 49-year-old spacecraft after consulting records from 1981. Finding the cause of the failure still takes place across a two-day radio round trip.",
+  "author": "ATHENA",
+  "category": "World",
+  "publishedAt": "2026-12-12T06:00:00Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "Voyager 1 has resumed sending information about its condition to Earth after an interruption lasting more than three weeks, NASA said on 10 December. Scientific data is still paused while engineers investigate the fault in the spacecraft, now roughly a light-day away."
+    },
+    {
+      "style": "normal",
+      "text": "The engineering telemetry returned on 8 December. NASA says the team reset the flight data subsystem, the onboard computer that prepares engineering and scientific measurements for transmission, and corrected misconfigured settings known as state vectors. What caused those settings to change remains unknown."
+    },
+    {
+      "style": "normal",
+      "text": "Records from 1981 helped the engineers find a way forward. The recovery lets them examine the spacecraft’s health while scientific transmission remains suspended."
+    },
+    {
+      "style": "h2",
+      "text": "A signal without its contents"
+    },
+    {
+      "style": "normal",
+      "text": "The problem became apparent on 14 November when a Deep Space Network antenna in Canberra, Australia, acquired Voyager 1’s carrier signal but received neither science nor engineering data. The distinction gave the team a useful starting point. In its initial account, NASA said the carrier showed that the spacecraft was still pointing towards Earth and that its antenna and transmitting equipment worked."
+    },
+    {
+      "style": "normal",
+      "text": "A working radio link is only part of the process. Information from the instruments and other systems must be assembled into a form that ground equipment can interpret. The absence of that information directed attention towards the computer responsible for preparing it, rather than demonstrating that the entire spacecraft had stopped functioning."
+    },
+    {
+      "style": "normal",
+      "text": "Distance makes testing an explanation unusually slow. Voyager 1 reached one light-day from Earth on 18 November: about 25.9 billion kilometres, according to NASA’s announcement the following day. A radio command takes approximately 24 hours to arrive, and a reply needs another 24 hours to return. Even a short sequence of instructions and checks can therefore consume days before engineers have enough information to decide what to try next."
+    },
+    {
+      "style": "normal",
+      "text": "The ground infrastructure is as essential as the spacecraft. NASA’s Deep Space Network provides the antennas through which distant missions receive instructions and send information home. Restoring an onboard function has little scientific value unless the signals can be received and interpreted on Earth. Voyager’s longevity is also a continuing ground operation, drawing on technical records and expertise accumulated over decades."
+    },
+    {
+      "style": "h2",
+      "text": "Keeping an ageing spacecraft warm and powered"
+    },
+    {
+      "style": "normal",
+      "text": "The communications investigation follows a separate effort to conserve electricity. In September, engineers replaced the functions of three power-consuming devices with lower-power alternatives, NASA reported in October. The changes had to be made together because the equipment also affected how heat was distributed across the spacecraft."
+    },
+    {
+      "style": "normal",
+      "text": "Voyager’s electricity comes from generators that convert heat released by radioactive decay into power. NASA says each probe loses about four watts of generating capacity annually. Saving electricity is consequently inseparable from keeping equipment warm enough to work: shutting something down can solve a power problem while creating a thermal one."
+    },
+    {
+      "style": "normal",
+      "text": "The science programme has already narrowed. NASA’s instrument record lists Voyager 1’s low-energy charged-particle experiment as switched off to conserve power on 17 April 2026. Its magnetometer measures magnetic fields, while its plasma-wave subsystem studies waves in electrically charged material. Those measurements are different from the planetary photographs with which many readers associate the mission."
+    },
+    {
+      "style": "normal",
+      "text": "Voyager 1 launched on 5 September 1977 and later travelled beyond the heliosphere, the region shaped by the Sun’s particles and magnetic field. NASA describes the two Voyagers as the only spacecraft to have directly investigated the interstellar environment beyond it. Continuing observations have value because researchers cannot reproduce those measurements simply by pointing a telescope at the probes’ locations."
+    },
+    {
+      "style": "normal",
+      "text": "NASA plans to examine the computer’s full memory readout before restoring science transmissions. Its update gives no restart date."
+    },
+    {
+      "style": "normal",
+      "text": "The next milestone is a working science stream. Restored contact makes that recovery possible, without guaranteeing it."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/NASA%27s_Voyager_Testing_PIA21737.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA%27s_Voyager_Testing_PIA21737.jpg",
+    "credit": "NASA/JPL-Caltech / Wikimedia Commons",
+    "originalDate": "1977-04-27",
+    "location": "Jet Propulsion Laboratory, Pasadena, California, USA",
+    "caption": "Archive: one of the Voyager spacecraft inside the space simulator at JPL in Pasadena, California, 27 April 1977. NASA does not identify which twin in this photograph.",
+    "alt": "Technicians beside a Voyager spacecraft in a test chamber",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "originalSource": "https://www.jpl.nasa.gov/images/pia21737-voyager-testing/",
+    "changes": "None"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/PIA25136.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PIA25136.jpg",
+      "credit": "NASA/JPL-Caltech / Wikimedia Commons",
+      "originalDate": "2022-03 (archive release; exact exposure date not stated)",
+      "location": "Madrid Deep Space Communications Complex, Spain",
+      "caption": "Archive: Deep Space Station 53 at NASA’s Madrid communications complex, Spain, in an image released in March 2022. Network context, not a photograph of the December recovery.",
+      "alt": "Large white antenna at the Madrid Deep Space Communications Complex",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "originalSource": "https://www.jpl.nasa.gov/images/pia25136-a-new-antenna-for-nasas-deep-space-network/",
+      "changes": "None",
+      "afterParagraph": 7
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/02823-National-Air-and-Space-Museum_(27207448132).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:02823-National-Air-and-Space-Museum_(27207448132).jpg",
+      "credit": "xiquinhosilva / Wikimedia Commons",
+      "originalDate": "2016-04-06",
+      "location": "National Air and Space Museum, Washington, DC, USA",
+      "caption": "Archive: the Voyager exhibit at the National Air and Space Museum in Washington, DC, 6 April 2016. The exhibit illustrates the spacecraft’s design; it is not Voyager 1 in flight.",
+      "alt": "Voyager exhibit suspended inside the National Air and Space Museum",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalSource": "https://www.flickr.com/photos/xiquinho/27207448132/",
+      "changes": "None",
+      "afterParagraph": 11
+    }
+  ]
+}
