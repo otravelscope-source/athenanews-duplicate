@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_fde3_f-69b173a66b2c8191827fb2de7776a762_d4bb33415c08819194f8ee338cc0afcd",
+  "editionRole": "space",
+  "topicKey": "la-palma-magic-lst-geminids-apod-2026-12-13",
+  "slug": "la-palma-magic-telescopes-gamma-ray-astronomy",
+  "title": "How La Palma’s giant mirrors turn atmospheric flashes into gamma-ray astronomy",
+  "subtitle": "A NASA image of meteors above the Canary Islands’ telescopes offers an entry point to a different kind of observation: detecting energetic cosmic light through the brief flashes it creates in the air.",
+  "author": "ATHENA",
+  "category": "World",
+  "publishedAt": "2026-12-14T22:28:00+03:00",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "NASA’s Astronomy Picture of the Day on 13 December shows Geminid meteors streaking above the MAGIC telescopes and the Large-Sized Telescope prototype on La Palma, in Spain’s Canary Islands. The bright trails make an inviting sky scene. The instruments beneath them study a much less visible phenomenon: extremely energetic radiation from the universe."
+    },
+    {
+      "style": "normal",
+      "text": "The featured picture is a composite by photographer Marcin Rosadziński, assembled from thousands of exposures taken over five nights in mid-December 2025. It is not a single exposure or a record of this year’s meteor shower. ATHENA’s photographs show separately dated archive views of the telescopes."
+    },
+    {
+      "style": "normal",
+      "text": "The distinction between the meteors and the observatory’s principal work is equally important. Geminids are associated with debris from asteroid 3200 Phaethon. Gamma rays are high-energy light. To study them from the ground, astronomers use what happens when that radiation encounters the atmosphere."
+    },
+    {
+      "style": "h2",
+      "text": "The atmosphere becomes part of the instrument"
+    },
+    {
+      "style": "normal",
+      "text": "A gamma ray arriving at Earth can initiate a cascade of particles in the air. Some of those charged particles travel faster than light travels through that medium and produce Cherenkov radiation, a faint, very brief flash. This does not mean they exceed light’s speed in a vacuum."
+    },
+    {
+      "style": "normal",
+      "text": "The telescopes collect that secondary light. Their cameras record the shape and timing of a shower, allowing scientists to infer properties of the incoming radiation. The method is indirect: a bright patch in the camera is evidence to analyse, not an ordinary photograph of a distant object."
+    },
+    {
+      "style": "normal",
+      "text": "At the Roque de los Muchachos Observatory, the two MAGIC telescopes each have a mirror 17 metres across. The Max Planck Institute for Physics, a member of the collaboration, describes their operating range as roughly 30 gigaelectronvolts to 100 teraelectronvolts. Those are units of energy, expressing how different this radiation is from the visible light our eyes detect."
+    },
+    {
+      "style": "normal",
+      "text": "The first MAGIC telescope began operating in 2003 and the second in 2009. Seeing the same atmospheric shower from more than one position helps reconstruct its path. It also helps researchers distinguish a potential gamma-ray signal from the abundant background produced by other energetic particles."
+    },
+    {
+      "style": "h2",
+      "text": "Why bigger mirrors and faster cameras matter"
+    },
+    {
+      "style": "normal",
+      "text": "The nearby LST-1 takes the large-mirror approach further. The Instituto de Astrofísica de Canarias describes a 23-metre dish with about 400 square metres of collecting area and a camera containing 1,855 photomultiplier tubes. The design is intended to capture flashes lasting only a few nanoseconds — billionths of a second."
+    },
+    {
+      "style": "normal",
+      "text": "A larger collecting surface can gather more of the scarce light from a shower. That matters especially near the lower-energy end of the telescopes’ range, where the atmospheric signal is weaker. A sensitive camera must then register the flash quickly enough to separate it from the continuing brightness of the night sky."
+    },
+    {
+      "style": "normal",
+      "text": "Speed also matters before an exposure. The LST design can turn towards a new target in less than 20 seconds, according to the institute. Such responsiveness is valuable when an energetic cosmic source changes rapidly and observations need to begin before the event fades."
+    },
+    {
+      "style": "normal",
+      "text": "These engineering specifications describe capabilities and design goals. They do not establish that every planned telescope is finished or that an entire future array is already operating. Commissioning, calibration and scientific observations are different stages, and a photograph alone cannot tell a reader which has been reached."
+    },
+    {
+      "style": "h2",
+      "text": "Reading a signal across cosmic distance"
+    },
+    {
+      "style": "normal",
+      "text": "One example of the science comes from the LST and MAGIC collaborations’ report on OP 313, a distant blazar — a galaxy whose central black hole powers a jet directed towards Earth. Their August 2026 account describes a gamma-ray detection made in December 2023, rather than a new observation this month."
+    },
+    {
+      "style": "normal",
+      "text": "The collaboration places the source at a distance corresponding to light travelling for about eight billion years. Detecting energetic radiation after such a journey gives researchers information both about the source and the intervening universe. It is not the same as directly imaging the black hole or visiting the conditions close to it."
+    },
+    {
+      "style": "normal",
+      "text": "The limits are part of the achievement. Atmospheric conditions affect the light reaching a ground-based instrument; particle backgrounds must be separated from the desired signal; and interpretation depends on calibration and physical models. Larger mirrors improve access to faint flashes, but they do not remove the need to test how those flashes were produced."
+    },
+    {
+      "style": "normal",
+      "text": "For a reader looking at NASA’s meteor scene, the observatory offers two different scales of discovery in the same landscape. Dust lights up the atmosphere nearby, while instruments use that atmosphere to investigate energetic processes far beyond the Solar System. Understanding how the measurement is made makes the result more remarkable, and its uncertainties easier to judge."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Cherenkov_Telescope_Array_LST-1.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherenkov_Telescope_Array_LST-1.jpg",
+    "credit": "Whyistheskyblue1 / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "originalDate": "2023-12-08",
+    "caption": "Archive: LST-1 at the Roque de los Muchachos Observatory on La Palma, Spain, at night on 8 December 2023. This is a separate photograph from the meteor composite featured by NASA in December 2026.",
+    "alt": "The LST-1 telescope under a starry sky on La Palma in December 2023.",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/MAGIC_Telescopes.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAGIC_Telescopes.jpg",
+      "credit": "H. Raab / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "originalDate": "2008-09-06",
+      "afterParagraph": 6,
+      "caption": "Archive: MAGIC I, left, and MAGIC II at Roque de los Muchachos, La Palma, Spain, 6 September 2008. The second telescope was still being completed; it began operating in 2009.",
+      "alt": "Two MAGIC telescope structures on La Palma in September 2008, with the second still under construction.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Magic-Telescope.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magic-Telescope.jpg",
+      "credit": "Robert Wagner / MAGIC / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "originalDate": "2004-01",
+      "afterParagraph": 10,
+      "caption": "Archive: the MAGIC telescope’s segmented mirror on La Palma, Spain, January 2004. Large reflective surfaces gather the brief atmospheric light used in gamma-ray observations.",
+      "alt": "The segmented reflecting surface of the MAGIC telescope on La Palma in January 2004.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  ]
+}
