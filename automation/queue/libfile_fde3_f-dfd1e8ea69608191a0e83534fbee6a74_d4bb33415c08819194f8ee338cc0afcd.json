@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_fde3_f-dfd1e8ea69608191a0e83534fbee6a74_d4bb33415c08819194f8ee338cc0afcd",
+  "editionRole": "space",
+  "topicKey": "solar-filament-differential-rotation-nasa-apod-2026-12-15",
+  "slug": "why-sun-equator-rotates-faster-than-poles",
+  "title": "Why the Sun's equator spins faster than its poles",
+  "subtitle": "A NASA astronomy feature reveals the movement of magnetic filaments across the Sun, opening a window into the physics of our nearest star.",
+  "author": "ATHENA",
+  "category": "World",
+  "publishedAt": "2026-12-16T08:02:00Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "A solar image featured by NASA on 15 December offers a striking reminder that the Sun does not rotate like a solid planet. The feature combines observations made over 12 days in May 2026, using hydrogen light and inverted brightness to make delicate magnetic structures more visible. It is a retrospective composite, not a single photograph of the Sun on the day it was published."
+    },
+    {
+      "style": "normal",
+      "text": "The structures are solar filaments, material suspended within the Sun's atmosphere by magnetic fields. As the star turns, the changing position of these features offers a way to follow its uneven rotation."
+    },
+    {
+      "style": "normal",
+      "text": "NASA gives the Sun's equatorial rotation period as approximately 25 Earth days, compared with about 35 to 36 days near the poles. The precise period depends on latitude and the method of measurement. The difference arises because the Sun consists of hot plasma, rather than a rigid surface that must turn as a single object."
+    },
+    {
+      "style": "h2",
+      "text": "A star with no solid surface"
+    },
+    {
+      "style": "normal",
+      "text": "Plasma is a state of matter containing electrically charged particles. Its movement interacts with magnetic fields, making solar motion more complicated than the rotation of an ordinary solid sphere. Regions at different latitudes can move past one another over time."
+    },
+    {
+      "style": "normal",
+      "text": "Imagine two points starting on the same north-south line: one near the equator and another much closer to a pole. After several days, the equatorial point will have moved farther around the star. An initially straight feature that spans those latitudes may therefore become stretched or distorted."
+    },
+    {
+      "style": "normal",
+      "text": "This differential rotation is one component of the solar dynamo, the process through which flows of conducting material help generate and reorganise the Sun's magnetic field. It is not the only process involved; convection and other plasma flows also contribute to the evolving field."
+    },
+    {
+      "style": "h2",
+      "text": "One structure, two ways of seeing it"
+    },
+    {
+      "style": "normal",
+      "text": "Solar filaments and prominences are closely related. Against the bright solar disk, a relatively cool structure can appear dark. Viewed from the side against space, it can instead stand out as an illuminated arc. The change in appearance does not necessarily indicate a different physical object."
+    },
+    {
+      "style": "normal",
+      "text": "NASA's STEREO spacecraft provided a particularly clear illustration in October 2012. Simultaneous observations from different viewing positions showed the same structure against the disk and extending above the visible edge. This is a useful lesson in scientific interpretation: a two-dimensional image does not necessarily reveal a structure's true shape or height."
+    },
+    {
+      "style": "normal",
+      "text": "Observatories also record the Sun in different wavelengths. Each measurement highlights different physical conditions; combining the observations can reveal connections that are not apparent in visible light alone. Colours assigned to ultraviolet images are a way of displaying measurements, not necessarily the colours a human observer would see."
+    },
+    {
+      "style": "h2",
+      "text": "From observation to space weather"
+    },
+    {
+      "style": "normal",
+      "text": "Filaments can persist for extended periods or become unstable. When a magnetic configuration changes, solar material may be propelled into space. Some eruptions generate coronal mass ejections, which can disturb the environment around Earth if they travel in its direction. The presence of a filament is not itself a forecast of an imminent geomagnetic storm."
+    },
+    {
+      "style": "normal",
+      "text": "Understanding these magnetic structures helps researchers interpret the Sun's activity. A sequence of images can track the development of a feature, while observations from multiple positions help establish its geometry. Predicting the timing and consequences of an eruption remains more difficult than identifying a feature after it has formed."
+    },
+    {
+      "style": "normal",
+      "text": "The photographs accompanying this article are separately dated archive observations from NASA missions. They illustrate the physics behind the December feature, rather than reproducing its May 2026 composite or depicting a new eruption."
+    },
+    {
+      "style": "normal",
+      "text": "The significance of the Sun's uneven rotation lies in what it teaches us about stars more generally. Even our closest star is not a static ball of light: it is a changing system in which matter, motion and magnetism continually interact. The images make that complexity visible, while the physics explains why it matters."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Giant_prominence_on_the_sun_erupted.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_prominence_on_the_sun_erupted.jpg",
+    "credit": "NASA/SDO/AIA/Goddard Space Flight Center",
+    "license": "Public domain",
+    "alt": "Solar prominence stretching across the solar atmosphere",
+    "caption": "Archive: NASA's Solar Dynamics Observatory view of a prominence before its eruption on 31 August 2012. Not the December 2026 astronomy feature."
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/STEREO_view_of_solar_prominence_on_2012-10-14.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:STEREO_view_of_solar_prominence_on_2012-10-14.jpg",
+      "credit": "NASA/STEREO",
+      "license": "Public domain",
+      "alt": "Two simultaneous spacecraft views of a solar prominence",
+      "caption": "Archive: NASA STEREO's two perspectives on a solar prominence on 14 October 2012. The different viewing angles reveal its structure.",
+      "afterParagraph": 8
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Map_of_the_full_sun.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_the_full_sun.jpg",
+      "credit": "NASA/STEREO/SDO/GSFC",
+      "license": "Public domain",
+      "alt": "Composite map of the entire solar surface",
+      "caption": "Archive: full-Sun map made from STEREO and SDO observations on 14 October 2012. A different data visualization from the same observation date.",
+      "afterParagraph": 11
+    }
+  ]
+}

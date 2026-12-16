@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_fde3_f-d858b74c6794819186b05c5ac046e4f2_d4bb33415c08819194f8ee338cc0afcd",
+  "editionRole": "global",
+  "topicKey": "unicef-latin-america-caribbean-child-homicide-alert-2026-12-15",
+  "slug": "latin-america-caribbean-child-homicide-unicef-alert",
+  "title": "Child homicide rates in Latin America and the Caribbean are more than triple the global average",
+  "subtitle": "A new UNICEF assessment examines how violence restricts children's access to education, healthcare and ordinary childhood experiences, and calls for sustained protection and prevention.",
+  "author": "ATHENA",
+  "category": "Children",
+  "publishedAt": "2026-12-16T08:02:00Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "Children and adolescents in Latin America and the Caribbean face a homicide rate of 7.1 per 100,000, compared with 2.1 worldwide, UNICEF said at a Geneva briefing on 15 December. Its new Child Alert examines the wider consequences of armed violence, including forced displacement, exploitation and interrupted education."
+    },
+    {
+      "style": "normal",
+      "text": "The regional comparison is based on World Health Organization mortality estimates through 2023. It is not a count of deaths during 2026, and the average masks variation between countries and communities. WHO's estimates combine available registration data with modelling where records are incomplete."
+    },
+    {
+      "style": "normal",
+      "text": "The assessment places the security of children at the centre of a problem often discussed primarily in terms of policing. A child who cannot safely travel to school, meet friends or access medical care may experience the consequences of violence without appearing in a homicide statistic."
+    },
+    {
+      "style": "h2",
+      "text": "When education becomes inaccessible"
+    },
+    {
+      "style": "normal",
+      "text": "UNICEF reported that armed violence led to the closure of more than 1,600 Haitian schools during the 2024–25 academic year. A closed classroom represents more than a disruption to lessons: schools can provide predictable routines, contact with trusted adults and a means of identifying children who need support."
+    },
+    {
+      "style": "normal",
+      "text": "For families forced to move, continuity of education may depend on practical details. Is there a place at another school? Can a family afford the journey? Will a child's previous learning be recognised? The answers can shape whether a temporary interruption becomes a much longer absence."
+    },
+    {
+      "style": "normal",
+      "text": "These questions also matter for children who remain in their neighbourhoods. An open school is of limited value if the journey to it is unsafe. Public authorities need to measure access as well as the number of facilities operating."
+    },
+    {
+      "style": "h2",
+      "text": "Different risks, equal rights"
+    },
+    {
+      "style": "normal",
+      "text": "UNICEF describes adolescent boys as particularly exposed to lethal violence, while girls face serious risks of sexual violence and exploitation. These patterns do not mean that boys cannot experience sexual violence or that girls are protected from killings. Services must respond to each child's circumstances rather than rely on assumptions based on gender."
+    },
+    {
+      "style": "normal",
+      "text": "The agency's report also draws attention to children exploited by armed groups. Protection needs to continue after a child leaves such a situation. A return to school, confidential healthcare and support for families can help rebuild a life that has been interrupted. Children should not be defined solely by what has happened to them."
+    },
+    {
+      "style": "normal",
+      "text": "The information available does not establish that every country in the region faces an identical crisis. UNICEF notes that national figures for Brazil, Ecuador and Costa Rica use different definitions and data systems; United Nations-verified violations in Haiti are a separate measure. Combining these figures into a single total would obscure rather than clarify the problem."
+    },
+    {
+      "style": "h2",
+      "text": "Measuring prevention"
+    },
+    {
+      "style": "normal",
+      "text": "The Child Alert calls for investment in community-based prevention, child protection and essential services. The practical challenge for governments is to translate these priorities into support that remains available beyond a short project or a single budget cycle."
+    },
+    {
+      "style": "normal",
+      "text": "A useful prevention programme needs to ask not only whether recorded violence has declined, but whether children can participate in ordinary life. Attendance, the availability of safe reporting channels, access to counselling and the experiences of children returning to education can all help illuminate that question. These measures are complementary, not substitutes for reliable mortality data."
+    },
+    {
+      "style": "normal",
+      "text": "There is a particular responsibility to hear from children themselves without putting them at additional risk. Their accounts of barriers to learning, transport and recreation can inform services, but participation must remain voluntary and confidential where necessary."
+    },
+    {
+      "style": "normal",
+      "text": "ATHENA's assessment is that public security should be judged partly by the freedoms children are able to exercise. Being able to learn, play, visit friends and seek help safely is not a secondary outcome of development. It is a fundamental measure of whether institutions are protecting childhood."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/EsmeraldasStreetScene.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EsmeraldasStreetScene.jpg",
+    "credit": "Diego Tirira / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "alt": "Street scene in Esmeraldas, Ecuador",
+    "caption": "Archive: street life in Esmeraldas, Ecuador, 10 March 2005. This contextual photograph does not depict a current incident or identify anyone as a victim."
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%C3%89cole_P%C3%A8re_Basile_Moreau%2C_Carrefour%2C_Haiti.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89cole_P%C3%A8re_Basile_Moreau%2C_Carrefour%2C_Haiti.jpg",
+      "credit": "Bdx / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "alt": "Secondary school courtyard in Carrefour, Haiti",
+      "caption": "Archive: Père Basile Moreau secondary school in Carrefour, Haiti, 31 May 2017. Education context; the image does not establish that this school has closed.",
+      "afterParagraph": 7
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Esmeraldas_City.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esmeraldas_City.JPG",
+      "credit": "KelvinLemos / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "alt": "Night view of Esmeraldas city in Ecuador",
+      "caption": "Archive: Esmeraldas at night, uploaded to Wikimedia Commons on 23 February 2009; original capture date not specified. Not a depiction of the current security situation.",
+      "afterParagraph": 11
+    }
+  ]
+}
