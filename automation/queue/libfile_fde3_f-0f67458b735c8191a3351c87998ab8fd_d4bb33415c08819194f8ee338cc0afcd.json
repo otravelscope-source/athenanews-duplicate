@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_fde3_f-0f67458b735c8191a3351c87998ab8fd_d4bb33415c08819194f8ee338cc0afcd",
+  "editionRole": "nature",
+  "topicKey": "lake-magadi-landsat-colours-2026-12-15",
+  "slug": "kenya-lake-magadi-red-water-salt-ecosystem",
+  "title": "Why Kenya’s Lake Magadi turns red, then reveals a vast bed of salt",
+  "subtitle": "New Landsat observations of the Rift Valley lake offer a view of the relationship between seasonal water levels, mineral deposits and life adapted to extreme conditions.",
+  "author": "ATHENA",
+  "category": "World",
+  "publishedAt": "2026-12-17T12:50:00+03:00",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "Two satellite views of Kenya's Lake Magadi, published by NASA's Earth Observatory on 15 December, reveal how dramatically a saline lake can change over the course of a few weeks. In the first image, much of the water appears red. In the second, pale expanses of exposed minerals dominate more of the lakebed."
+    },
+    {
+      "style": "normal",
+      "text": "The observations were made on 19 November and 13 December 2026 by instruments aboard Landsat 8 and Landsat 9. The change illustrates a seasonal process in an unusual environment, but two snapshots alone are not evidence of a long-term decline in the lake or proof that climate change caused this particular difference."
+    },
+    {
+      "style": "normal",
+      "text": "Magadi lies in the southern part of Kenya's Great Rift Valley, where mineral-rich waters, evaporation and geothermal springs contribute to an environment very different from an ordinary freshwater lake."
+    },
+    {
+      "style": "h2",
+      "text": "A lake whose colour has a biological explanation"
+    },
+    {
+      "style": "normal",
+      "text": "Water chemistry determines which organisms can flourish. At sufficiently high salt concentrations, many organisms that live in freshwater cannot function normally. Others have evolved ways of maintaining the chemical balance inside their cells in conditions that would damage less specialised forms of life."
+    },
+    {
+      "style": "normal",
+      "text": "Some salt-adapted microorganisms produce coloured compounds. When these organisms become abundant, their pigments can change the appearance of the surrounding water. NASA interprets the red November image in terms of conditions suitable for such microorganisms. Differences around the lake's margins may reflect other microbial communities living in water with different properties."
+    },
+    {
+      "style": "normal",
+      "text": "A satellite can measure reflected light across a large area, but colour is not a direct count of organisms. Establishing which microbes are present, and how their populations vary, requires samples and measurements on the ground. Remote observations and fieldwork answer complementary questions."
+    },
+    {
+      "style": "h2",
+      "text": "Minerals exposed as water recedes"
+    },
+    {
+      "style": "normal",
+      "text": "The December image shows more of the light-coloured salt bed. Magadi contains substantial deposits of trona, a mineral used in the production of soda ash. NASA notes that mineral extraction has taken place there for more than a century, supported by the lake's unusual geological setting."
+    },
+    {
+      "style": "normal",
+      "text": "The lake therefore offers both a biological habitat and a source of industrial material. Evaporation changes the concentration of dissolved substances, while the springs and intermittent inflows supply water and minerals. These processes occur at different rates across the landscape."
+    },
+    {
+      "style": "normal",
+      "text": "In assessing environmental change, researchers need to separate the effects of seasonal variation from longer-term trends. Images collected at similar times of year over several years, combined with measurements of rainfall, water chemistry and human activity, would provide a stronger basis for assessing the lake's trajectory than a comparison of just two dates."
+    },
+    {
+      "style": "h2",
+      "text": "Wildlife in a landscape of extremes"
+    },
+    {
+      "style": "normal",
+      "text": "The lake's value extends beyond its microorganisms. NASA identifies cyanobacteria as a food source for lesser flamingos visiting Magadi. The Kenya Wildlife Service's reporting on simultaneous flamingo counts at several Rift Valley lakes highlights why these habitats need to be considered together: mobile birds may move between feeding grounds as conditions change."
+    },
+    {
+      "style": "normal",
+      "text": "A count at one lake is therefore not automatically a measure of the entire regional population. Nor can the newly released Landsat images establish whether the number of birds has increased or decreased."
+    },
+    {
+      "style": "normal",
+      "text": "The hot springs are also home to Magadi tilapia, a fish adapted to alkaline water and unusually high temperatures. NASA describes temperatures above 40 degrees Celsius in parts of its habitat. Such environments provide scientists with examples of biological adaptation, while also raising questions about how specialised species respond when local conditions change beyond the range they can tolerate."
+    },
+    {
+      "style": "h2",
+      "text": "What the changing colours can tell us"
+    },
+    {
+      "style": "normal",
+      "text": "Magadi is a reminder that an ecosystem's appearance and its health are not interchangeable. A brilliant red surface may reflect abundant microbial life under particular chemical conditions, while pale mineral deposits may emerge as water recedes. Neither colour, considered alone, provides a complete ecological diagnosis."
+    },
+    {
+      "style": "normal",
+      "text": "For conservation, the useful evidence includes repeated observations of water levels, local spring conditions, microbial communities and wildlife movement. Scientists can compare those records with changes in rainfall and land use to distinguish patterns from isolated events."
+    },
+    {
+      "style": "normal",
+      "text": "The satellite images offer a starting point for that work, and an opportunity for readers to look at a familiar East African landscape through the lens of chemistry and biology. The lake's unusual inhabitants demonstrate how specific conditions can sustain distinctive forms of life. Understanding those conditions is central to understanding what it would take to protect them."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Lake_Magadi_2014.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Magadi_2014.jpg",
+    "credit": "Ninara / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "originalDate": "2014-12-18",
+    "caption": "Archive: Lake Magadi, Kenya, 18 December 2014. This view predates the 2026 Landsat observations.",
+    "alt": "Lake Magadi in Kenya"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Lake_Magadi%2C_Kenya.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Magadi%2C_Kenya.jpg",
+      "credit": "Yonas Kidane / Sentinel-2 / Copernicus EU / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "originalDate": "2020-10-05",
+      "caption": "Archive: inverted false-colour view of Lake Magadi and its surroundings from Sentinel-2 data captured 5 October 2020. This is not one of the new Landsat images or a natural-colour photograph.",
+      "alt": "False-colour satellite view of Lake Magadi and surroundings",
+      "afterParagraph": 5
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Flamingos_at_lake_Magadi.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamingos_at_lake_Magadi.jpg",
+      "credit": "Antony Trivet / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "originalDate": "2018-05-29",
+      "caption": "Archive: flamingos seen at a distance at Lake Magadi, Kenya, 29 May 2018. This photograph is not evidence of the current flock size or species composition.",
+      "alt": "Flamingos in the distance at Lake Magadi",
+      "afterParagraph": 10
+    }
+  ]
+}
