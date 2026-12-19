@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_fde3_f-43f5c7d7851c8191bd40df182fbe2d4a_d4bb33415c08819194f8ee338cc0afcd",
+  "topicKey": "webb-hebe-population-iii-evidence-2026-12-18",
+  "slug": "webb-primordial-stars-galaxy-hebe",
+  "title": "Webb strengthens evidence for primordial stars in galaxy Hebe",
+  "subtitle": "Hydrogen and helium signals near a distant galaxy point towards stars formed from almost pristine gas. The case is stronger, but the interpretation still depends on models and the limits of what Webb can detect.",
+  "author": "ATHENA",
+  "category": "World",
+  "editionRole": "space",
+  "publishedAt": "2026-12-19T09:36:07Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "Astronomers using the James Webb Space Telescope have strengthened the case that a small galaxy called Hebe contains stars of the primordial kind that first illuminated the universe. NASA highlighted the findings on 18 December, describing evidence from a system seen as it was about 440 million years after the Big Bang."
+    },
+    {
+      "style": "normal",
+      "text": "The researchers favour stars formed from almost pristine gas, known as Population III stars, as the explanation for unusually strong emission from hydrogen and helium. They have not resolved and identified each individual star. Their conclusion comes from interpreting the combined light and testing which physical models can account for it."
+    },
+    {
+      "style": "normal",
+      "text": "Hebe lies near the distant galaxy GN-z11. It offers a possible way to examine how the earliest stellar populations changed their surroundings, helping to create the chemical conditions from which later generations of stars and planets emerged."
+    },
+    {
+      "style": "h2",
+      "text": "A second signal makes the case stronger"
+    },
+    {
+      "style": "normal",
+      "text": "An earlier helium-line detection, reported in 2024, left uncertainty about the source. A team led by Hannah Übler of the Max Planck Institute for Extraterrestrial Physics subsequently detected a hydrogen emission line at the same location. Finding a second, consistent signal helps establish that the earlier feature was correctly identified."
+    },
+    {
+      "style": "normal",
+      "text": "Übler’s paper describes observations made on 9 April 2025, with 6.9 hours of exposure using Webb’s Near-Infrared Spectrograph. The instrument separates light into wavelengths, allowing researchers to look for the characteristic emission of different elements rather than relying on a photograph’s colours."
+    },
+    {
+      "style": "normal",
+      "text": "The team reported a hydrogen-line signal-to-noise ratio of 5.9 and no detected emission lines from heavier elements. Its analysis accounted for contamination from a foreground galaxy and adjusted uncertainties because the standard processing underestimated noise. Those steps matter when the claimed object is faint and lies close to other sources of light."
+    },
+    {
+      "style": "normal",
+      "text": "A complementary study led by Cambridge astronomer Roberto Maiolino confirmed the helium emission with higher-resolution spectroscopy. It resolved two components separated by about 120 kilometres per second. The accepted manuscript, published online in Monthly Notices of the Royal Astronomical Society on 3 December, identifies Population III stars as the most plausible explanation."
+    },
+    {
+      "style": "normal",
+      "text": "NASA’s 18 December announcement therefore brings together a developing body of research. It is not the date on which all the observations were made or all the papers first appeared. Earlier versions of the studies circulated during 2026."
+    },
+    {
+      "style": "h2",
+      "text": "Why the missing elements matter"
+    },
+    {
+      "style": "normal",
+      "text": "The earliest stars formed before earlier stellar generations could enrich their birth clouds with substantial quantities of heavier elements. Astronomers use “metals” for elements heavier than helium, including carbon and oxygen—not just substances such as iron."
+    },
+    {
+      "style": "normal",
+      "text": "NASA explains that heavier elements help gas cool and fragment, allowing lower-mass stars to form. Stars born from much less enriched gas are expected to behave differently. The new analyses suggest Hebe’s stars could average more than 100 times the Sun’s mass. That is an inference from the models, not a set of individual stars weighed directly."
+    },
+    {
+      "style": "normal",
+      "text": "Mass matters because it shapes a star’s radiation, lifetime and eventual contribution to its surroundings. Testing these predictions would help connect theories of the first stellar populations with observations of the universe they helped transform."
+    },
+    {
+      "style": "h2",
+      "text": "A strong candidate still has limits"
+    },
+    {
+      "style": "normal",
+      "text": "No detected metal lines does not mean an instrument has proved that every heavier atom is absent. Measurements have sensitivity limits. The scientists compare the allowed composition and emission strengths with models; the match supports an interpretation rather than supplying a direct chemical inventory of each star."
+    },
+    {
+      "style": "normal",
+      "text": "Maiolino’s team examined competing explanations, including hot, evolved Wolf-Rayet stars and black-hole activity. Its March preprint judged some black-hole scenarios less plausible but not completely excluded. The later accepted abstract describes Population III stars as the best explanation and says the authors found no satisfactory alternative. That strengthening of the case should not erase the distinction between observation and interpretation."
+    },
+    {
+      "style": "normal",
+      "text": "The two observational studies also analyse the same small system. Their complementary measurements strengthen the evidence for Hebe, but they do not establish how common such stars were throughout the early universe. Further observations of this object and other candidates will be needed to test how widely its apparent properties apply."
+    },
+    {
+      "style": "normal",
+      "text": "Webb’s achievement is to make that testing possible. A faint signal can now be checked against another spectral line, alternative physical explanations and explicit measurement uncertainties. The scientific advance lies both in the promising candidate and in the increasingly demanding evidence used to judge it."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/GN-z11_in_the_GOODS-North_field_%28weic2406a%29.jpg",
+    "alt": "Webb’s GOODS-North field, with an inset identifying GN-z11, released on 4 March 2024. Archive astronomical image with an enlarged inset; this earlier presentation does not identify Hebe.",
+    "caption": "Webb’s GOODS-North field, with an inset identifying GN-z11, released on 4 March 2024. Archive astronomical image with an enlarged inset; this earlier presentation does not identify Hebe.",
+    "credit": "NASA, ESA, CSA, B. Robertson (UC Santa Cruz), B. Johnson (CfA), S. Tacchella (Cambridge), M. Rieke (University of Arizona), D. Eisenstein (CfA)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GN-z11_in_the_GOODS-North_field_(weic2406a).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "originalDate": "2024-03-04"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pushing_NIRSpec_into_Clean_Room_%289967095474%29.jpg",
+      "alt": "Engineers move Webb’s NIRSpec instrument into a clean room at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, 27 September 2013. Archive photograph.",
+      "caption": "Engineers move Webb’s NIRSpec instrument into a clean room at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, 27 September 2013. Archive photograph.",
+      "credit": "NASA Goddard/Chris Gunn / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pushing_NIRSpec_into_Clean_Room_(9967095474).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalDate": "2013-09-27",
+      "afterParagraph": 5
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Archival_Image-_Webb%27s_Mirror_in_the_Goddard_Cleanroom.jpg",
+      "alt": "Webb’s mirror in the Goddard clean room, Greenbelt, Maryland, 14 October 2016, after optical testing. Archive photograph of the telescope before launch.",
+      "caption": "Webb’s mirror in the Goddard clean room, Greenbelt, Maryland, 14 October 2016, after optical testing. Archive photograph of the telescope before launch.",
+      "credit": "NASA/Chris Gunn / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archival_Image-_Webb%27s_Mirror_in_the_Goddard_Cleanroom.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalDate": "2016-10-14",
+      "afterParagraph": 8
+    }
+  ]
+}
