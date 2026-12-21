@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_fde3_f-797b6cb31dbc81919a7dd7b8d354b9c4_d4bb33415c08819194f8ee338cc0afcd",
+  "topicKey": "who-big-catch-up-final-results-2026-12-17",
+  "slug": "who-big-catch-up-vaccination-21-million-children",
+  "title": "Catch-up vaccination reached more than 21 million children in 36 countries",
+  "subtitle": "A new World Health Organization report documents progress after pandemic-era disruptions. The next test is whether routine services can keep reaching children who have been missed.",
+  "category": "Health",
+  "editionRole": "global",
+  "author": "ATHENA",
+  "publishedAt": "2026-12-21T06:17:06.618Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "The Big Catch-Up vaccination initiative reached more than 21 million children aged one to four with at least one catch-up vaccination, the World Health Organization said in a results report released on 17 December. The findings document gains across 36 participating countries after years in which many children missed routine appointments."
+    },
+    {
+      "style": "normal",
+      "text": "WHO reports that an estimated 159 million catch-up doses were administered over the initiative. It separately records 236 million doses delivered. The figures measure different things: a dose supplied to a programme is not necessarily a dose administered to a child, and a child who receives several doses counts once in the child total."
+    },
+    {
+      "style": "normal",
+      "text": "The initiative began in April 2023 after immunization coverage fell during the COVID-19 pandemic. Its purpose was not simply to restart appointments. Children who aged out of routine visits while services were disrupted could remain behind even after regular clinics reopened. Catch-up work meant finding them, checking what they had already received and giving them another chance to enter the vaccination system."
+    },
+    {
+      "style": "h2",
+      "text": "What the first doses tell us"
+    },
+    {
+      "style": "normal",
+      "text": "WHO says more than 17 million children received a first dose of measles vaccine during the initiative. It also reports that more than 14 million children it describes as previously zero-dose received their first pentavalent vaccination. That combination vaccine protects against five diseases, including diphtheria and whooping cough. These groups can overlap, and neither number should be added to the total children reached."
+    },
+    {
+      "style": "normal",
+      "text": "A first dose matters in its own right. It does not, however, show that a child received every vaccine recommended in the national schedule or returned for all subsequent doses. That difference is central to understanding what the campaign achieved and what health services still need to do."
+    },
+    {
+      "style": "normal",
+      "text": "The 36 countries were supported by Gavi, the Vaccine Alliance, with technical assistance from WHO and UNICEF. WHO says they are home to nearly 60 per cent of the world's children it describes as never having received a vaccine. That concentration helps explain why directing resources to these countries could reach so many children, but the results cannot be extrapolated to countries outside the programme."
+    },
+    {
+      "style": "h2",
+      "text": "Bringing services together"
+    },
+    {
+      "style": "normal",
+      "text": "In Ethiopia, WHO says health teams combined catch-up vaccination with other care rather than relying exclusively on separate vaccination appointments. During a 2025 polio campaign, teams reached children who were unvaccinated or under-vaccinated while offering nutrition screening and counselling, among other services."
+    },
+    {
+      "style": "normal",
+      "text": "That approach changes what a family gets from one encounter with a health worker. Combining services can make an outreach visit more useful for a caregiver who has to travel, arrange time away from work or bring other children along. It also makes the work of staffing and supplying each visit more demanding. The Ethiopian example shows what was combined, not that every child in the country was reached or that the same arrangement will work everywhere."
+    },
+    {
+      "style": "normal",
+      "text": "Earlier vaccination outreach in Pakistan, shown in the archive photographs, illustrates why care outside a fixed clinic is not a new idea. Those images predate the Big Catch-Up and are not evidence of the results reported this week."
+    },
+    {
+      "style": "h2",
+      "text": "What has to last"
+    },
+    {
+      "style": "normal",
+      "text": "A time-limited campaign can concentrate workers and supplies. Routine services have a different task: they must make the next appointment possible after the campaign has ended. That means being able to identify which children missed a dose, maintaining reliable supplies and keeping outreach available in places a clinic alone does not reach."
+    },
+    {
+      "style": "normal",
+      "text": "For families, the measure of recovery is practical. Can a child who missed a visit be seen again without starting the process from scratch? Can a caregiver learn what is due, and can the health system tell who still has no access? National totals cannot answer those questions for every district."
+    },
+    {
+      "style": "normal",
+      "text": "The new figures offer a reason for optimism without erasing those gaps. Millions of children received doses they had missed. The next achievement will be making that access ordinary rather than exceptional."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Pakistan_Vaccination_Campaign_%2836374809824%29.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pakistan_Vaccination_Campaign_(36374809824).jpg",
+    "credit": "CDC Global / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "caption": "Archive: A vaccination worker attends to a child in Pakistan, 11 February 2015. This photograph predates the Big Catch-Up.",
+    "alt": "A worker and caregiver sit with a child during vaccination outreach in Pakistan"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ensuring_Polio_Vaccination_-_Pakistan_%2816433406444%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ensuring_Polio_Vaccination_-_Pakistan_(16433406444).jpg",
+      "credit": "CDC Global / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "caption": "Archive: A polio vaccination-status check near the Sindh–Punjab border in Pakistan, 12 November 2014. Not part of the Big Catch-Up.",
+      "alt": "Families and field workers gathered beside a farm path in Pakistan",
+      "afterParagraph": 6
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Vaccinating_Children_Against_Polio_-_Pakistan_%2817055006741%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vaccinating_Children_Against_Polio_-_Pakistan_(17055006741).jpg",
+      "credit": "CDC Global / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "caption": "Archive: Polio vaccination outreach in cotton fields in Rahim Yar Khan, Pakistan, 13 November 2014. Not part of the Big Catch-Up.",
+      "alt": "Health workers and families meet beside a cotton field in Pakistan",
+      "afterParagraph": 12
+    }
+  ]
+}

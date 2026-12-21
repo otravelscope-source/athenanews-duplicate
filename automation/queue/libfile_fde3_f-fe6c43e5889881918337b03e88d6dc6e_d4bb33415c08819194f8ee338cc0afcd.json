@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_fde3_f-fe6c43e5889881918337b03e88d6dc6e_d4bb33415c08819194f8ee338cc0afcd",
+  "topicKey": "december-solstice-2026-kampala-equator-explainer",
+  "slug": "december-solstice-2026-kampala-equator",
+  "title": "The December solstice arrives tonight in Kampala. What changes near the equator?",
+  "subtitle": "The same tilt gives the Northern Hemisphere its shortest day and the Southern Hemisphere its longest. Close to the equator, the differences are much less dramatic.",
+  "category": "World",
+  "editionRole": "space",
+  "author": "ATHENA",
+  "publishedAt": "2026-12-21T06:17:06.618Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "The December solstice arrives at 23:50 on Monday in Kampala, or 20:50 Universal Time, according to astronomical calculations. It is one instant for the whole planet. What people experience at that instant, and during the daylight hours around it, depends on where they live."
+    },
+    {
+      "style": "normal",
+      "text": "North of the equator, the December solstice marks the start of astronomical winter. South of it, the same event marks the start of astronomical summer. In Kampala, so close to the equator, there is no sudden change from long days to short ones. Daylight remains close to 12 hours throughout the year."
+    },
+    {
+      "style": "h2",
+      "text": "The tilt is what matters"
+    },
+    {
+      "style": "normal",
+      "text": "Earth spins on an axis that is tilted by about 23.4 degrees relative to the perpendicular to its orbit. That axis points approximately the same way as Earth travels around the Sun. In December, the north end of the axis leans away from the Sun and the south end leans towards it."
+    },
+    {
+      "style": "normal",
+      "text": "From Earth, this makes the Sun appear as far south in the sky as it gets during the year. At local solar noon, it stands directly overhead near the Tropic of Capricorn. That happens along the tropic at different clock times as Earth turns, not everywhere along the latitude at the stated instant of the solstice."
+    },
+    {
+      "style": "normal",
+      "text": "For observers far north, the Sun traces a shorter, lower arc across the sky in December. In the Southern Hemisphere, the opposite is true. At comparable latitudes on opposite sides of the equator, one community is approaching its annual minimum of daylight as the other reaches its maximum."
+    },
+    {
+      "style": "normal",
+      "text": "Distance from the Sun is not what gives Earth its opposite seasons. Both hemispheres share essentially the same distance from the Sun at any one time. If distance were the main explanation, both would warm and cool together. Instead, the tilt changes how long the Sun is above the horizon and how directly its light strikes the ground."
+    },
+    {
+      "style": "h2",
+      "text": "What Kampala can notice"
+    },
+    {
+      "style": "normal",
+      "text": "Near the equator, sunrise and sunset are separated by roughly half a day throughout the year. But the Sun still changes where it rises, how high it climbs and which way it passes relative to an observer at noon."
+    },
+    {
+      "style": "normal",
+      "text": "On a clear December day in Kampala, watch a fixed vertical object from the ground. Around solar noon, its shadow points generally north because the Sun is in the southern sky. Months later, when the Sun passes north of the city at noon, the shadow points the other way. Solar noon is when the Sun is highest locally; it need not fall at noon on a clock."
+    },
+    {
+      "style": "normal",
+      "text": "The safest way to follow these changes is to observe a shadow cast by an ordinary post or a building from the same spot, rather than look directly at the Sun. Marking its direction on different dates turns a slow change into something visible."
+    },
+    {
+      "style": "h2",
+      "text": "Ancient markers of the same event"
+    },
+    {
+      "style": "normal",
+      "text": "Some monuments make the seasonal swing especially easy to picture. At Newgrange in Ireland, the winter sunrise illuminates a passage through an opening above the entrance on mornings around the solstice, according to UNESCO documentation. At Stonehenge in England, a principal axis aligns with the direction of winter sunset and summer sunrise. That alignment does not by itself establish every purpose for which the monument was built."
+    },
+    {
+      "style": "normal",
+      "text": "The photographs show earlier years and sites, not observations of tonight's event. The solstice is not an eclipse or a flash in the sky, and in Kampala its calculated instant comes well after dark. What it offers is a reference point. From monuments that mark the returning light to the shadow of an ordinary post, the clues come from the same tilt of Earth."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Magical_Stonehenge_-_geograph.org.uk_-_1628518.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magical_Stonehenge_-_geograph.org.uk_-_1628518.jpg",
+    "credit": "Peter Trimming / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "caption": "Archive: Sunset at Stonehenge, England, on 19 December 2009, shortly before that year's December solstice.",
+    "alt": "Stonehenge silhouetted against an orange sky at sunset"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Stonehenge_at_winter_solstice_sunrise%2C_December_2018.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge_at_winter_solstice_sunrise,_December_2018.jpg",
+      "credit": "Moonraker / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "caption": "Archive: Sunrise near the December solstice at Stonehenge, England, 22 December 2018.",
+      "alt": "A low sunrise behind Stonehenge and visitors gathered in the distance",
+      "afterParagraph": 8
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/NewgrangeTombEntrance.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NewgrangeTombEntrance.jpg",
+      "credit": "Allen Karsina / Wikimedia Commons",
+      "license": "Public domain",
+      "caption": "Archive: The entrance and roof box at Newgrange in Ireland, photographed 8 October 2006.",
+      "alt": "Stone entrance and opening above the passage at Newgrange",
+      "afterParagraph": 12
+    }
+  ]
+}
