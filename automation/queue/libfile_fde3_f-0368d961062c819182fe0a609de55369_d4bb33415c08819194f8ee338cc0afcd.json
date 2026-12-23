@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "approved": true,
+  "sourceLibraryId": "libfile_fde3_f-0368d961062c819182fe0a609de55369_d4bb33415c08819194f8ee338cc0afcd",
+  "topicKey": "webb-five-years-launch-engineering-2026-12-21",
+  "slug": "webb-five-years-mirrors-sunshield-infrared",
+  "title": "Webb approaches five years since launch: how folding mirrors and a heat shield opened its view",
+  "subtitle": "Space & Astronomy | An anniversary explainer on the engineering that lets the telescope collect faint infrared light, and the limits that still shape its observations.",
+  "author": "ATHENA",
+  "category": "World",
+  "editionRole": "space",
+  "publishedAt": "2026-12-23T13:45:16.331Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "NASA has released a retrospective of the James Webb Space Telescope’s launch and deployment ahead of its fifth launch anniversary on 25 December. The film, published on 21 December, draws attention to the engineering that had to work before the observatory could begin studying distant galaxies, forming stars and other worlds."
+    },
+    {
+      "style": "normal",
+      "text": "Webb launched from French Guiana aboard an Ariane 5 rocket on Christmas Day in 2021. A partnership led by NASA with the European Space Agency and the Canadian Space Agency, it faced a problem familiar to anyone packing a large object into a small container, but with consequences far beyond an awkward journey: its mirror and heat shield were too large to travel unfolded."
+    },
+    {
+      "style": "normal",
+      "text": "This anniversary explainer follows how those choices shape the science. Webb’s view depends on collecting faint light, keeping its own heat from overwhelming that light, and measuring what the light contains."
+    },
+    {
+      "style": "h2",
+      "text": "Eighteen mirrors working as one"
+    },
+    {
+      "style": "normal",
+      "text": "The primary mirror is roughly 6.5 metres across and consists of 18 hexagonal segments. NASA’s mirror documentation explains why the team chose lightweight beryllium: it is strong for its mass and holds its shape well at very low temperatures. A thin gold coating helps reflect infrared light."
+    },
+    {
+      "style": "normal",
+      "text": "The segments sit on a structure whose side sections folded for launch. An April 2017 photograph of ground preparations at NASA’s Goddard Space Flight Center shows both mirror wings folded back and the secondary mirror stowed. It records a test-era configuration, years before the telescope reached space."
+    },
+    {
+      "style": "normal",
+      "text": "Unfolding did not automatically turn the segments into one perfectly focused surface. Engineers used Webb’s near-infrared camera to obtain separate, initially unfocused images of a star from the different segments. They then calculated adjustments to bring the mirrors into alignment."
+    },
+    {
+      "style": "normal",
+      "text": "NASA says the alignment process works to tolerances of tens of nanometres. It was tested on Earth in a cold vacuum at Johnson Space Center during a roughly 100-day campaign. The resulting precision allows a segmented structure to perform as a single telescope rather than deliver multiple blurred views."
+    },
+    {
+      "style": "h2",
+      "text": "Why darkness is not enough"
+    },
+    {
+      "style": "normal",
+      "text": "Infrared astronomy detects light beyond the red end of human vision. A warm telescope emits infrared radiation of its own, so simply placing an instrument above the atmosphere does not solve the problem. Its temperature must be controlled as carefully as its focus."
+    },
+    {
+      "style": "normal",
+      "text": "Webb’s sunshield measures about 21 by 14 metres. Its five thin layers are made from a plastic called Kapton with reflective coatings. The layers are separated so heat can escape from their edges; each successive layer towards the telescope is cooler."
+    },
+    {
+      "style": "normal",
+      "text": "NASA’s explanation of the design also stresses stability. Repeated heating and cooling would make materials expand and contract, disturbing the alignment of the optics. The shield therefore helps maintain a steady environment as well as a cold one."
+    },
+    {
+      "style": "normal",
+      "text": "Testing involved much more than checking a sheet of reflective material. A full-size sunshield test unit was stacked and unfurled at Northrop Grumman’s facility in Redondo Beach, California, in 2014. The archive photograph accompanying this article shows that test hardware, not the observatory operating in space."
+    },
+    {
+      "style": "h2",
+      "text": "A distant observing position"
+    },
+    {
+      "style": "normal",
+      "text": "Webb operates near the second Sun–Earth Lagrange point, known as L2, about 1.5 million kilometres from Earth. It travels in a halo orbit around that region while orbiting the Sun, rather than circling Earth in the way Hubble does."
+    },
+    {
+      "style": "normal",
+      "text": "This arrangement keeps the Sun, Earth and Moon on the shielded side of the observatory. Webb remains outside Earth’s atmosphere, which absorbs much infrared light, and its halo orbit avoids the shadows of Earth and the Moon. Thrusters periodically adjust its position."
+    },
+    {
+      "style": "normal",
+      "text": "The distance brings a trade-off. Webb cannot be serviced in the way astronauts repaired and upgraded Hubble. Nor can it safely point anywhere at any moment: its viewing region changes as it moves, while the sunshield must continue protecting the telescope."
+    },
+    {
+      "style": "normal",
+      "text": "The scientific return is more than a gallery of images. Each of Webb’s four scientific instruments includes spectroscopy capabilities, which spread light into its component wavelengths. Different materials absorb and emit different wavelengths, giving astronomers evidence about the matter they are observing."
+    },
+    {
+      "style": "normal",
+      "text": "Some remote galaxies are visible to Webb because light that began at shorter wavelengths has been stretched into the infrared. Cooler objects, including planets and dust, also emit much of their light in that range. These are physical reasons for Webb’s design, not simply improvements in photographic sharpness."
+    },
+    {
+      "style": "normal",
+      "text": "An anniversary marks a completed journey, not a guarantee about the next discovery. The telescope’s value lies in turning extremely faint signals into measurements that researchers can test and interpret. Its folding structures, precise mirrors and layered shield make that continuing work possible."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/James_Webb_Space_Telescope_Mirror_Seen_in_Full_Bloom_%2833433274343%29.jpg",
+    "alt": "Archive: technicians move Webb’s unfolded telescope assembly in a clean room at NASA’s Goddard Space Flight Center, Greenbelt, Maryland, 13 April 2017.",
+    "caption": "Archive: technicians move Webb’s unfolded telescope assembly in a clean room at NASA’s Goddard Space Flight Center, Greenbelt, Maryland, 13 April 2017.",
+    "credit": "NASA/Desiree Stover / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Mirror_Seen_in_Full_Bloom_(33433274343).jpg"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/A_Lift_of_the_James_Webb_Space_Telescope_%2834178550015%29.jpg",
+      "alt": "Archive: Webb’s mirror wings are folded and its secondary mirror stowed during a lift at NASA Goddard, Greenbelt, Maryland, 20 April 2017.",
+      "caption": "Archive: Webb’s mirror wings are folded and its secondary mirror stowed during a lift at NASA Goddard, Greenbelt, Maryland, 20 April 2017.",
+      "credit": "NASA/Chris Gunn / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Lift_of_the_James_Webb_Space_Telescope_(34178550015).jpg",
+      "afterParagraph": 5
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/James_Webb_telescope_sunshield.jpg",
+      "alt": "Archive: a full-size Webb sunshield test unit at Northrop Grumman in Redondo Beach, California, 10 July 2014. This is ground-test hardware, not an image of Webb in orbit.",
+      "caption": "Archive: a full-size Webb sunshield test unit at Northrop Grumman in Redondo Beach, California, 10 July 2014. This is ground-test hardware, not an image of Webb in orbit.",
+      "credit": "NASA/Chris Gunn / Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Webb_telescope_sunshield.jpg",
+      "afterParagraph": 12
+    }
+  ]
+}
