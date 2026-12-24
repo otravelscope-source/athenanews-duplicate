@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "approved": true,
+  "topicKey": "snow-leopard-iucn-2026-revised-population",
+  "slug": "snow-leopard-global-assessment-population-estimate",
+  "title": "Scientists have a clearer count of snow leopards, but not evidence of recovery",
+  "subtitle": "A new global assessment and subsequent research updates are helping conservationists understand where the elusive mountain cats survive. The improved estimate does not mean their population has grown.",
+  "author": "ATHENA",
+  "category": "World",
+  "editionRole": "nature",
+  "publishedAt": "2026-12-24T06:00:00.000Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "Snow leopards have long been among the world's most difficult large cats to count. They occupy mountain landscapes across 12 Asian countries, often travelling over extensive territories and appearing only intermittently in the cameras researchers use to monitor them."
+    },
+    {
+      "style": "normal",
+      "text": "An updated assessment issued by the International Union for Conservation of Nature on 3 December estimates there are about 6,118 mature snow leopards remaining in the wild. The uncertainty range is substantial, from 5,352 to 7,006 mature animals, and the species remains classified as Vulnerable."
+    },
+    {
+      "style": "normal",
+      "text": "The assessment, led by Wildlife Conservation Society researcher Justine Shanti Alexander, brought together experts and survey results from across the cats' range. WCS revisited the findings in its year-end conservation review on 21 December. Separately, the Snow Leopard Trust explained this month how more comparable survey methods have strengthened the evidence behind population estimates."
+    },
+    {
+      "style": "normal",
+      "text": "The important advance is scientific, not demographic. A more reliable estimate helps researchers understand the extent and distribution of the population, but a larger number than some previous estimates cannot be interpreted as recovery. Improved surveys can reveal animals that were present all along but previously went undetected."
+    },
+    {
+      "style": "h2",
+      "text": "Counting a cat that is rarely seen"
+    },
+    {
+      "style": "normal",
+      "text": "The challenge begins with geography. Snow leopards inhabit steep, often remote terrain in the Himalayas, Tibetan Plateau and Central Asian mountain systems. Researchers may cover large tracts of habitat without encountering many animals, and a survey that fails to detect a cat does not necessarily establish its absence."
+    },
+    {
+      "style": "normal",
+      "text": "Camera traps provide one piece of evidence. Each animal's pattern of markings can help researchers recognise individuals photographed repeatedly. Genetic information from biological samples provides another way to establish individual identity. The photographs and samples are then analysed statistically to estimate density while allowing for animals whose movements never bring them within reach of a particular camera or sampling point."
+    },
+    {
+      "style": "normal",
+      "text": "A series of photographs, in other words, is not simply a tally of sightings. The same cat may appear on several cameras, while others are not recorded at all. Survey design, the area covered and how likely animals are to be detected all influence the resulting estimate."
+    },
+    {
+      "style": "normal",
+      "text": "The Population Assessment of the World's Snow Leopards initiative, endorsed by the 12 range-country governments in 2017, established a common approach to surveys. Mongolia, Nepal, India, Kyrgyzstan, Bhutan and Pakistan now have national estimates developed with standardised methods, according to WCS. China has undertaken a major national-scale assessment as well."
+    },
+    {
+      "style": "normal",
+      "text": "More consistent methods mean future monitoring can provide a stronger basis for comparison. Researchers will be better placed to distinguish a real change in animal numbers from a change in how those numbers are measured."
+    },
+    {
+      "style": "h2",
+      "text": "Beyond the boundaries of protected areas"
+    },
+    {
+      "style": "normal",
+      "text": "Better surveys have also drawn attention to parts of the former range where the animals appear to have disappeared. The updated assessment maps approximately 14,870 square kilometres where they are considered locally extinct or possibly extinct. The latter designation means that historical presence is known but recent surveys have not established that cats still occur there."
+    },
+    {
+      "style": "normal",
+      "text": "The Wildlife Conservation Society says only about a quarter of the species' mapped range is within protected areas. Across the remaining landscapes, mining, transport and energy infrastructure, declining populations of wild prey and conflict with livestock owners can threaten the animals' survival. Climate change adds uncertainty about how suitable habitat will shift over coming decades."
+    },
+    {
+      "style": "normal",
+      "text": "The assessment projects that continuing pressures could reduce the population by at least 10 per cent over roughly 24 years. This is a projection rather than an inevitable outcome. Conservation decisions made in the intervening years can influence what happens."
+    },
+    {
+      "style": "normal",
+      "text": "Snow leopards need terrain large enough to hunt, disperse and reproduce. Protected areas can help, but their effectiveness also depends on whether animals are able to move between them. That places a responsibility on governments and developers to consider the consequences of new infrastructure and on conservation organisations to work with pastoral communities whose livelihoods are also at stake."
+    },
+    {
+      "style": "normal",
+      "text": "The ability to count snow leopards more accurately is an achievement made possible by years of fieldwork across national borders. The next test is whether that improved knowledge leads to actions that keep their habitats connected and support the people who share them."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Snow_Leopard_in_Ladakh%28_Photo_by_Tashi_Lonchay%29.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow_Leopard_in_Ladakh%28_Photo_by_Tashi_Lonchay%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Tashi Lonchay / Wikimedia Commons",
+    "caption": "Wild snow leopard in the upper valley of Phyang village, Ladakh, India; archive photograph, not part of the new survey. 9 April 2016.",
+    "alt": "Snow leopard in rocky Ladakh habitat"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/A_landscape_picture_of_the_Tost_Local_Protected_Area_in_South_Gobi%2C_Mongolia_01.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_landscape_picture_of_the_Tost_Local_Protected_Area_in_South_Gobi%2C_Mongolia_01.JPG",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ksuryawanshi / Wikimedia Commons",
+      "caption": "The Tost Local Protected Area in South Gobi, Mongolia, in autumn; archive habitat context. 21 November 2011.",
+      "alt": "Mountain landscape in Mongolia’s South Gobi",
+      "afterParagraph": 5
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Snow_Leopard_footprints.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow_Leopard_footprints.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Pursob64 / Wikimedia Commons",
+      "caption": "Snow leopard tracks near Machhapuchhare Base Camp, Annapurna Conservation Area, Nepal; archive. 31 October 2013.",
+      "alt": "Snow leopard footprints in Nepal",
+      "afterParagraph": 11
+    }
+  ],
+  "sourceLibraryId": "libfile_fde3_f-48e006bd9ec88191afbb6d9214d6fda3_d4bb33415c08819194f8ee338cc0afcd"
+}
