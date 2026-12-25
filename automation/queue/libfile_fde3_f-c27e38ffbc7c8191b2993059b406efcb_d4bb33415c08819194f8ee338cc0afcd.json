@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "approved": true,
+  "topicKey": "hubble-ds-tucanae-ab-magnetic-atmosphere-dec2026",
+  "slug": "hubble-ds-tucanae-star-planet-atmospheric-escape",
+  "title": "Hubble finds a young star drawing gas from its planet’s atmosphere",
+  "subtitle": "The planet DS Tucanae A b is losing hydrogen. Observations suggest its host star’s magnetic field can redirect some of that escaping gas towards the star, revealing a surprising stage in planetary evolution.",
+  "author": "ATHENA",
+  "category": "World",
+  "editionRole": "space",
+  "publishedAt": "2026-12-25T06:00:00.000Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "Astronomers using the Hubble Space Telescope have observed hydrogen moving at high speeds near a young planet and found evidence that it is being funnelled towards the planet's host star instead of simply blowing out into space."
+    },
+    {
+      "style": "normal",
+      "text": "The finding, reported by NASA on 24 December and published in Nature Astronomy, concerns a warm world named DS Tucanae A b. It is approximately Neptune-sized and travels around a young, Sun-like star situated about 140 light-years from Earth."
+    },
+    {
+      "style": "normal",
+      "text": "The planet completes an orbit in just eight days, remaining within about 13 million kilometres of its star. That proximity exposes it to the radiation and activity of a young stellar environment, which can cause gas from the outer atmosphere to escape."
+    },
+    {
+      "style": "normal",
+      "text": "NASA's Transiting Exoplanet Survey Satellite, or TESS, discovered the planet in 2019 by observing the slight dimming of starlight as it passed in front of its host. A team led by astronomer Leonardo dos Santos at the Space Telescope Science Institute began examining it with Hubble in 2020 to investigate what happens to its atmosphere."
+    },
+    {
+      "style": "h2",
+      "text": "How astronomers followed the escaping gas"
+    },
+    {
+      "style": "normal",
+      "text": "A star's light carries information about the material it encounters. When that light passes through hydrogen near a planet, the gas can absorb particular wavelengths. The resulting spectrum provides clues to what the gas is made of and whether it is moving towards or away from the observer."
+    },
+    {
+      "style": "normal",
+      "text": "Using Hubble's ability to study ultraviolet light and examine spectra in detail, the researchers detected hydrogen moving at speeds of roughly 100 to 400 kilometres per second in the direction of the star."
+    },
+    {
+      "style": "normal",
+      "text": "They had anticipated gas being carried away under the influence of the stellar wind. Instead, the measurements pointed to a more complicated interaction. The observations also indicated hydrogen in regions that come before and after the planet along its path."
+    },
+    {
+      "style": "normal",
+      "text": "The team compared the measurements with models of the system. Its preferred explanation is that atmospheric gas first escapes from the planet and then encounters the magnetic structures of the young star. In the models, those structures guide some of the material inward."
+    },
+    {
+      "style": "normal",
+      "text": "This distinction matters when interpreting the images accompanying the research. Hubble did not take a close-up photograph of streams of gas falling onto the star. The released illustration represents the scientists' interpretation of the spectral observations; the evidence comes from measured light and comparisons with physical models."
+    },
+    {
+      "style": "h2",
+      "text": "A planet whose future is still changing"
+    },
+    {
+      "style": "normal",
+      "text": "Young stars can be far more active than mature stars like the Sun today. They emit radiation capable of heating the upper layers of a planet's atmosphere. As particles gain energy, some can travel far enough to escape the planet's gravitational pull. Magnetic fields can then influence how the electrically charged material moves through the surrounding space."
+    },
+    {
+      "style": "normal",
+      "text": "The new observations show why it is useful to study planets during this stage of their lives. The atmosphere that forms around a young planet is not necessarily the atmosphere that remains billions of years later."
+    },
+    {
+      "style": "normal",
+      "text": "NASA reports that the study estimates a loss rate equivalent to more than four Earth masses over a billion years. With the planet estimated to have less than 15 times Earth's mass, such a rate could significantly reshape it if maintained."
+    },
+    {
+      "style": "normal",
+      "text": "But that calculation is not a prediction that the atmosphere will certainly disappear. Over time the star's activity is expected to change, and the remaining gas may become richer in elements heavier than hydrogen as hydrogen escapes. Both effects could decelerate atmospheric loss. The current estimate should not be treated as an unchanging rate over the planet's lifetime."
+    },
+    {
+      "style": "normal",
+      "text": "The researchers intend to examine other systems with Hubble to see whether similar atmospheric flows occur elsewhere. Finding the same pattern in multiple systems would help scientists establish whether the interaction is unusual or part of a broader process affecting young planets."
+    },
+    {
+      "style": "normal",
+      "text": "For now, DS Tucanae A b provides a striking reminder that a planet's evolution is connected to its star. Understanding the circulation and loss of atmospheric material is another step towards explaining how worlds that began under different conditions acquire the extraordinary diversity astronomers observe today."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/DS_Tucanae_A_System_%28Artist%E2%80%99s_Concept%29_%281541521%29.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DS_Tucanae_A_System_%28Artist%E2%80%99s_Concept%29_%281541521%29.jpg",
+    "license": "Public domain",
+    "credit": "NASA, ESA, Ralf Crawford (STScI)",
+    "caption": "NASA’s artist’s concept of DS Tucanae A b and its host star, showing the proposed gas flow along magnetic field lines; illustration, not a direct photograph. 24 December 2026.",
+    "alt": "Artist’s concept of DS Tucanae A b losing atmospheric gas"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/KSC-20180213-PH-KLS01_0003_%2826415521908%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KSC-20180213-PH-KLS01_0003_%2826415521908%29.jpg",
+      "license": "Public domain",
+      "credit": "NASA/Kim Shiflett / Wikimedia Commons",
+      "caption": "The Transiting Exoplanet Survey Satellite at Kennedy Space Center during preflight preparation; archive photograph. 13 February 2018.",
+      "alt": "TESS spacecraft during preflight preparation",
+      "afterParagraph": 4
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/S125-E-006948_-_Photo_of_Hubble.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S125-E-006948_-_Photo_of_Hubble.jpg",
+      "license": "Public domain",
+      "credit": "NASA / Wikimedia Commons",
+      "caption": "Hubble Space Telescope during the STS-125 servicing mission; archive photograph, not the DS Tuc observations. 13 May 2009.",
+      "alt": "Hubble Space Telescope in Earth orbit",
+      "afterParagraph": 10
+    }
+  ],
+  "sourceLibraryId": "libfile_fde3_f-c27e38ffbc7c8191b2993059b406efcb_d4bb33415c08819194f8ee338cc0afcd"
+}
