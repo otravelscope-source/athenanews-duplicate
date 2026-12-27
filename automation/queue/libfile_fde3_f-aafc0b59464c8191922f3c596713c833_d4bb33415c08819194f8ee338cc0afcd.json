@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "approved": true,
+  "topicKey": "nasa-apod-millet-starry-night-orion-dec2026",
+  "slug": "millet-starry-night-nasa-orion-meteors",
+  "title": "What Millet’s Starry Night reveals about the sky above us",
+  "subtitle": "NASA’s feature of a nineteenth-century painting offers a guide to the stars, meteors and dark skies that inspired it.",
+  "author": "ATHENA",
+  "category": "Culture",
+  "editionRole": "space",
+  "publishedAt": "2026-12-27T06:00:00.000Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "NASA's Astronomy Picture of the Day set aside spacecraft imagery on 26 December for a painting made nearly two centuries ago. In Jean-François Millet's Starry Night, small points of light shine across a vast dark sky above a country path."
+    },
+    {
+      "style": "normal",
+      "text": "Painted around 1850, the work is now held by Yale University Art Gallery. NASA's accompanying explanation identifies recognisable astronomical features in it: Sirius, parts of the constellation Orion and several meteors. The picture offers a different way to explore the sky, beginning not with a telescope, but with the experience of looking at it from Earth."
+    },
+    {
+      "style": "normal",
+      "text": "Millet, a French artist associated with the rural landscapes of Barbizon, is known for his depictions of agricultural life. The dark countryside in his painting is not merely a backdrop. The landscape helps establish the scale of the sky above it, while the familiar outlines of the stars give the scene a connection with an observable universe."
+    },
+    {
+      "style": "h2",
+      "text": "What the bright stars tell us"
+    },
+    {
+      "style": "normal",
+      "text": "One of the most striking stars in Millet's sky is Sirius. It is the brightest star as seen from Earth at night and belongs to the constellation Canis Major. The fact that it appears especially bright to our eyes does not mean it is the most luminous star in the universe."
+    },
+    {
+      "style": "normal",
+      "text": "A star's apparent brightness depends on both its actual energy output and its distance from us. Our view is also affected by atmospheric conditions. On a night when a bright star is close to the horizon, its light passes through more air, where turbulence can make it appear to shimmer or change colour."
+    },
+    {
+      "style": "normal",
+      "text": "Orion is another familiar feature. Its three conspicuous belt stars form a relatively straight line, a useful starting point for finding other objects in the sky. Continuing along the belt in one direction leads the eye towards Sirius."
+    },
+    {
+      "style": "normal",
+      "text": "NASA's explainer on Orion notes that the constellation is a pattern of stars viewed from our particular position in the galaxy. The stars themselves are not all the same distance away; if we could travel to a different part of the Milky Way, the pattern might look entirely different."
+    },
+    {
+      "style": "normal",
+      "text": "This is one of the ways a picture of the sky can help teach astronomy. A two-dimensional arrangement of lights can be a guide to locating objects, while disguising the tremendous differences in depth and scale between them."
+    },
+    {
+      "style": "h2",
+      "text": "When a star seems to fall"
+    },
+    {
+      "style": "normal",
+      "text": "The long pale strokes across the painting are interpreted as meteors, an entirely different phenomenon from the fixed points of starlight. A meteor appears when a small piece of material from space enters Earth's atmosphere at speed and produces a brief luminous trail."
+    },
+    {
+      "style": "normal",
+      "text": "Most of the fragments responsible for these flashes come from asteroids or comets. A piece that survives passage through the atmosphere and reaches the ground is called a meteorite."
+    },
+    {
+      "style": "normal",
+      "text": "Meteor showers occur when Earth encounters streams of debris left behind by other solar system bodies. They are often named for a constellation or point in the sky from which their trails appear to radiate. During the Orionid shower, for example, Earth encounters material left by Halley's Comet. The meteors have nothing to do with the distant stars of Orion itself."
+    },
+    {
+      "style": "normal",
+      "text": "NASA's identification of meteors in Millet's work is not proof that he was depicting a named meteor shower or an exact night. The painting is an artistic composition; its stars can be recognised without treating every brushstroke as a scientific measurement."
+    },
+    {
+      "style": "h2",
+      "text": "The night sky as a place of observation"
+    },
+    {
+      "style": "normal",
+      "text": "A painting of this kind also invites a closer look at something increasingly difficult to experience in brightly lit towns: a richly dark night sky. Artificial lights scattered by the atmosphere can create a glow that reduces the contrast between stars and their surroundings. The result is that the fainter things become harder to see."
+    },
+    {
+      "style": "normal",
+      "text": "NASA's skywatching guidance points out that observing from a darker location helps reveal more stars and features of the Milky Way. No advanced equipment is needed to begin recognising the brightest objects. The view changes with the time of night, the season and the observer's location, so a constellation visible over France will not necessarily appear at the same angle from Kampala."
+    },
+    {
+      "style": "normal",
+      "text": "Millet's picture stands at the intersection of two ways of paying attention to the world. Astronomers ask what produces the light and how far it has travelled. An artist can ask how that same light feels when seen above familiar fields, roads and trees. The two kinds of observation do not need to compete. Both begin with noticing what is already present in the sky."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Starry_Night_by_Jean-Fran%C3%A7ois_Millet.jpeg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starry_Night_by_Jean-Fran%C3%A7ois_Millet.jpeg",
+    "license": "Public domain",
+    "credit": "Jean-François Millet; photographic reproduction by Yale University Art Gallery / Wikimedia Commons",
+    "caption": "Starry Night, oil on canvas by Jean-François Millet, as featured in NASA’s 26 December 2026 APOD; photographic reproduction of a painting, not a scientific sky exposure. c. 1850 (painting).",
+    "alt": "Millet’s dark rural landscape with stars and meteors"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Orion_and_Sirius_in_the_Sky_%28Bali%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orion_and_Sirius_in_the_Sky_%28Bali%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "I Gede Krisna Dharmayudha / Wikimedia Commons",
+      "caption": "Orion and Sirius in the night sky above Bali, Indonesia; contemporary archive sky photograph, not a reconstruction of Millet’s sky. 31 October 2025.",
+      "alt": "Orion and Sirius in the night sky",
+      "afterParagraph": 2
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Meteor_Shower_%28NHQ202508030001%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meteor_Shower_%28NHQ202508030001%29.jpg",
+      "license": "Public domain",
+      "credit": "NASA/Bill Ingalls / Wikimedia Commons",
+      "caption": "A meteor streaking above Spruce Knob, West Virginia, during the Perseid and Alpha Capricornid showers; 30-second exposure, not the meteor depicted by Millet. 3 August 2025.",
+      "alt": "Meteor streak in a dark star-filled sky",
+      "afterParagraph": 8
+    }
+  ],
+  "sourceLibraryId": "libfile_fde3_f-aafc0b59464c8191922f3c596713c833_d4bb33415c08819194f8ee338cc0afcd"
+}

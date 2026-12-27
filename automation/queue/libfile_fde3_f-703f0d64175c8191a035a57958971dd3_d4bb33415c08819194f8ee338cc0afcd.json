@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "approved": true,
+  "topicKey": "india-hpv-national-vaccination-dec2026",
+  "slug": "india-hpv-vaccination-campaign-coverage-december-2026",
+  "title": "India reports HPV vaccination has reached more than nine in ten eligible girls",
+  "subtitle": "The national campaign has extended its deadline to March 2027, as officials seek to reach girls who have not yet received protection against future cervical cancer.",
+  "author": "ATHENA",
+  "category": "Health",
+  "editionRole": "global",
+  "publishedAt": "2026-12-27T06:00:00.000Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "India has reported that more than nine in ten girls in the target group for its national human papillomavirus vaccination campaign have received the vaccine, marking significant progress in an effort to prevent cervical cancer long before it develops."
+    },
+    {
+      "style": "normal",
+      "text": "The Ministry of Health and Family Welfare put the campaign's coverage at 92.33 per cent as of 15 December. Anupriya Patel, the minister of state for health and family welfare, gave the figure in a written parliamentary reply on 22 December."
+    },
+    {
+      "style": "normal",
+      "text": "Launched in Ajmer on 28 February, the nationwide campaign was designed around an estimated annual population of 12 million girls aged 14. The government has extended it until 31 March 2027, allowing additional time to reach girls who have not yet received the vaccine."
+    },
+    {
+      "style": "normal",
+      "text": "The achievement is important for women's health, although the reported coverage must be distinguished from the eventual outcome of preventing cancer. The programme is too recent to show how cervical cancer incidence will change in the girls' adult lives."
+    },
+    {
+      "style": "h2",
+      "text": "Preventing a disease years before it appears"
+    },
+    {
+      "style": "normal",
+      "text": "Persistent infection with high-risk types of human papillomavirus, or HPV, can produce changes in the cells of the cervix. Over time, some of those changes may become cancerous if they are not detected and treated."
+    },
+    {
+      "style": "normal",
+      "text": "The World Health Organization identifies cervical cancer as a largely preventable disease. Vaccination before exposure to HPV helps reduce the risk of developing the infection that can lead to cancer later in life."
+    },
+    {
+      "style": "normal",
+      "text": "India's campaign uses Gardasil, a vaccine targeting four types of HPV, including types 16 and 18, which are associated with cervical cancer. The national programme offers a single dose free of charge to eligible girls at designated public health facilities, with parental consent. The decision to vaccinate remains voluntary."
+    },
+    {
+      "style": "normal",
+      "text": "For families who would otherwise have to pay for preventive care, the removal of the vaccine's purchase cost is a significant part of the intervention. It makes access less dependent on household income, though families may still face transport costs and difficulties reaching a clinic."
+    },
+    {
+      "style": "h2",
+      "text": "The work behind the coverage figure"
+    },
+    {
+      "style": "normal",
+      "text": "A government review published on 25 December records that the campaign had passed 10 million doses by 21 November. At that point, officials estimated coverage at nearly 87 per cent of the identified target cohort. The December figure indicates further progress since that milestone."
+    },
+    {
+      "style": "normal",
+      "text": "The public health ministry's update describes several ways the campaign is trying to reach families. Schools have been used as a setting for conversations with parents, while information on vaccine safety and frequently asked questions has been distributed through digital services and public communication channels. Information on the U-WIN platform is available in 12 languages."
+    },
+    {
+      "style": "normal",
+      "text": "These measures address an important part of preventive medicine. A medical service can be available in principle while the people it is intended for remain unsure where to go, what it costs or why they should use it. Communication is especially important when the benefit may not be visible for many years."
+    },
+    {
+      "style": "normal",
+      "text": "The overall percentage cannot disclose which districts have reached nearly every eligible girl and which are still struggling. Girls living far from clinics, those who are out of school and those whose families have limited access to health information may require different routes into the programme. Reaching them is a reason to keep the campaign open rather than treating the national average as the end of the work."
+    },
+    {
+      "style": "h2",
+      "text": "Beyond a successful vaccination campaign"
+    },
+    {
+      "style": "normal",
+      "text": "The WHO's global cervical cancer elimination strategy sets three complementary objectives: high HPV vaccination coverage among girls by the age of 15, screening women at specified ages, and effective treatment for women with precancerous changes or cancer."
+    },
+    {
+      "style": "normal",
+      "text": "India's campaign addresses the first part of that strategy for its targeted girls. It does not mean all women currently at risk are protected, that every girl has received the vaccine or that screening can be abandoned. Women who were already adults when the programme began still need access to appropriate screening and treatment."
+    },
+    {
+      "style": "normal",
+      "text": "A single, government-reported national coverage figure is also not an independently verified assessment of the whole system. More detailed regional reporting and a clear account of which eligible girls remain unvaccinated would help establish whether the gains are being shared widely."
+    },
+    {
+      "style": "normal",
+      "text": "For the millions of girls who received the vaccine, the progress is concrete nonetheless. They have had access to a preventive intervention that their mothers or grandmothers may not have had at the same age. The value of the next phase will be measured not only by the number of doses administered, but by whether the remaining girls can be reached and whether women can depend on preventive care throughout their lives."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Female_health_workers_in_India_%2834332433890%29.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_health_workers_in_India_%2834332433890%29.jpg",
+    "license": "CC BY 2.0",
+    "credit": "CDC Global / Wikimedia Commons",
+    "caption": "Women health workers preparing for immunisation activities in India; archive photograph, not the 2026 HPV campaign. 28 June 2006.",
+    "alt": "Women health workers in India"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Gardasil_vaccine.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gardasil_vaccine.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Whispyhistory / Wikimedia Commons",
+      "caption": "Archive photograph of quadrivalent Gardasil vaccine packaging and syringe; not a dose from the Indian campaign. 26 August 2020.",
+      "alt": "Quadrivalent Gardasil vaccine in packaging",
+      "afterParagraph": 3
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Front_View_of_Primary_Health_Centre_Addakal_Mahabubnagar_Telanagana_India.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_View_of_Primary_Health_Centre_Addakal_Mahabubnagar_Telanagana_India.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Kavali Chandrakanth KCK / Wikimedia Commons",
+      "caption": "Primary health centre, Addakal, Telangana, India; archive context, not a verified HPV vaccination site. 28 December 2020.",
+      "alt": "Primary health centre in Addakal, Telangana",
+      "afterParagraph": 8
+    }
+  ],
+  "sourceLibraryId": "libfile_fde3_f-703f0d64175c8191a035a57958971dd3_d4bb33415c08819194f8ee338cc0afcd"
+}
