@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "approved": true,
+  "topicKey": "thailand-libong-dugong-seagrass-monitoring-december-2026",
+  "slug": "thailand-libong-dugongs-seagrass-recovery-evidence",
+  "title": "Thailand’s returning dugongs highlight the need to restore seagrass",
+  "subtitle": "Sightings of mothers and calves in Trang offer grounds for hope, while research shows how much their feeding habitat has changed.",
+  "author": "ATHENA",
+  "category": "World",
+  "editionRole": "nature",
+  "publishedAt": "2026-12-30T06:00:00.000Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "Dugongs are being seen again near Thailand’s Libong Island, but the condition of the seagrass on which they depend remains an important measure of whether those sightings herald lasting recovery. Reports from Trang province in November and December describe animals feeding in local waters, including mothers and calves, after serious losses of underwater meadows in recent years."
+    },
+    {
+      "style": "normal",
+      "text": "A November 13 report by Thai newspaper Thairath, citing the government's marine and coastal resources department, described a survey covering 729 square kilometres of coastal waters around Trang. Officials recorded 28 dugongs near Chuyo Cape, including three mother-calf pairs. Those observations are encouraging, but they are preliminary results of a particular survey, not a new census of the whole Thai population."
+    },
+    {
+      "style": "normal",
+      "text": "In December, Khaosod English reported that dugongs were feeding among seagrass affected by a growth identified as cyanobacteria. Some cyanobacteria produce toxins, but the account did not establish whether the growth in these meadows was toxic or had harmed the animals. The presence of dugongs in an area does not by itself demonstrate that the food available there is sufficient or safe."
+    },
+    {
+      "style": "h2",
+      "text": "What an underwater meadow can reveal"
+    },
+    {
+      "style": "normal",
+      "text": "Research published in June in Aquatic Conservation: Marine and Freshwater Ecosystems gives a more detailed picture of the relationship between dugongs and the seagrass around Libong. A team from Prince of Songkla University mapped the vegetation between 2022 and 2024, combining aerial photographs, satellite observations and field checks."
+    },
+    {
+      "style": "normal",
+      "text": "Within the areas mapped by the study, seagrass extent decreased from 3.56 square kilometres in 2022 to 1.16 in 2024. The researchers also examined the visible marks left by feeding animals and found that activity was concentrated in meadows that remained intact over time. Less continuous vegetation was associated with less feeding activity."
+    },
+    {
+      "style": "normal",
+      "text": "A dugong's feeding trail is evidence of how it uses a habitat. It cannot tell researchers by itself whether the same individual has visited repeatedly or whether a different animal has arrived. Aerial counts pose a related challenge: animals can move between feeding grounds and spend periods submerged, outside a surveyor's view."
+    },
+    {
+      "style": "normal",
+      "text": "The study recorded 127 dugong sightings in 2023 and 78 in 2024, with animals more widely dispersed in the latter year. Those counts were sighting records rather than estimates of unique individuals. They cannot be compared directly with the November 2026 survey to calculate a recovery rate."
+    },
+    {
+      "style": "h2",
+      "text": "Households and habitats"
+    },
+    {
+      "style": "normal",
+      "text": "Seagrass is more than food for dugongs. It provides shelter and feeding areas for fish and other marine life, while the sediments beneath established meadows can hold organic carbon accumulated over many years. The loss of vegetation therefore changes the environment on which coastal families depend."
+    },
+    {
+      "style": "normal",
+      "text": "The regional Seagrass Ecosystem Services Project has documented these connections across Trang. Its fieldwork included 273 household respondents on the island of Koh Sukhon. Participants described changing catches and greater difficulty making a living from fishing and collecting marine resources. The researchers found fewer fish in surveyed degraded habitats around Koh Sukhon than in relatively intact meadows around Koh Mook."
+    },
+    {
+      "style": "normal",
+      "text": "The project also records an effort by residents at Boon Kong Bay, where communities have transplanted seagrass since 2007. Its assessments found established vegetation in parts of the bay that had previously become bare. That is evidence that restoration can establish vegetation under suitable local conditions, not proof that every damaged meadow will respond in the same way."
+    },
+    {
+      "style": "normal",
+      "text": "Restoration needs to be assessed alongside measures to prevent damage in the first place. Seagrass requires light and suitable sediment conditions; planting in a site where the original pressures remain can leave seedlings exposed to the same problems. Protecting existing meadows gives wildlife a continuing source of food while restoration experiments are evaluated over time."
+    },
+    {
+      "style": "h2",
+      "text": "Looking beyond the sightings"
+    },
+    {
+      "style": "normal",
+      "text": "For communities around Libong, the challenge is to make conservation compatible with daily livelihoods. The project has brought residents into ecological surveys and discussions about the management of fishing grounds. Local knowledge of currents, tides and places where animals feed can help scientists decide where to look, while measurements taken consistently can reveal changes that a single encounter cannot."
+    },
+    {
+      "style": "normal",
+      "text": "Dugongs sighted with calves are a reason to keep watching closely. To establish lasting recovery, researchers will need repeated, comparable surveys, evidence that seagrass is surviving across seasons and information on whether calves are reaching adulthood. The next stage of conservation is not simply to count animals returning, but to ensure they have a place where they can remain."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Dugong_in_Andaman_Islands.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dugong_in_Andaman_Islands.jpg",
+    "credit": "Vardhanjp / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "caption": "Archive: a dugong in India’s Andaman Islands on 18 April 2001; not an animal from the 2026 Trang survey.",
+    "alt": "Dugong underwater in the Andaman Islands"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Dugong_family.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dugong_family.jpg",
+      "credit": "Nicocolll / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "caption": "Archive: a dugong mother and calf above Ningaloo Reef, Western Australia, 12 May 2021; species context, not the Trang animals.",
+      "alt": "Dugong mother and calf in Australian waters",
+      "afterParagraph": 2
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%286%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%286%29.jpg",
+      "credit": "Максим Улитин (Maxim Ulitin) / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "caption": "Archive coastal view in Ko Libong, Trang, Thailand, original upload 9 April 2016; not evidence of present seagrass condition.",
+      "alt": "Coastal rock formations and water at Ko Libong",
+      "afterParagraph": 11
+    }
+  ],
+  "sourceLibraryId": "libfile_fde3_f-69bdf2f07238819188583281980e448a_d4bb33415c08819194f8ee338cc0afcd"
+}
