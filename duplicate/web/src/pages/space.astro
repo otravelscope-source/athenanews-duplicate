@@ -2,8 +2,9 @@
 import ScienceFront from '../components/ScienceFront.astro';
 import Layout from '../layouts/Layout.astro';
 import { articles } from '../lib/content';
-// Keep reviewed science companions in their desk even when general CMS categories differ.
-const stories=(await articles()).filter(a=>["december-solstice-2026-kampala-equator","webb-five-years-mirrors-sunshield-infrared","hubble-ds-tucanae-star-planet-atmospheric-escape","millet-starry-night-nasa-orion-meteors","iss-cooling-pump-replacement-second-spacewalk-december-2026"].includes(a.slug?.current || '') || /space|astronomy/i.test(a.category?.title||'') || /\b(voyager|telescope|astronomy|asteroid|galaxy|orbital|exoplanet|nasa|interstellar)\b/i.test(a.title));
+import { isSpaceStory } from '../lib/science-desk.mjs';
+// Route by reviewed edition role, retaining earlier and legacy listings.
+const stories=(await articles()).filter(isSpaceStory);
 const films = [
  {title:'JPL and the Space Age: Destination Moon',id:'UupndWl0G_I',topic:'Space Saturday · Selected 26 December 2026 (Kampala)',description:'NASA JPL’s hour-long documentary follows the setbacks and successes of the Ranger and Surveyor lunar missions, alongside the Mariner 2 mission to Venus. Originally released in 2011; selected for ATHENA on 26 December 2026.',source:'NASA Jet Propulsion Laboratory',url:'https://www.jpl.nasa.gov/who-we-are/documentary-series-jpl-and-the-space-age/episode-3-destination-moon/'},
  {title:'JPL and the Space Age: The Footsteps of Voyager',id:'4bim5EEwvVI',topic:'Space Saturday · Selected 19 December 2026 (Kampala)',description:'NASA JPL’s 56-minute documentary follows Voyager 2’s encounters with Uranus and Neptune and the effort to launch the Galileo mission to Jupiter, through archival footage and interviews. Originally released 25 August 2022; selected for ATHENA on 19 December 2026.',source:'NASA Jet Propulsion Laboratory',url:'https://www.jpl.nasa.gov/who-we-are/documentary-series-jpl-and-the-space-age/episode-6-the-footsteps-of-voyager/'},

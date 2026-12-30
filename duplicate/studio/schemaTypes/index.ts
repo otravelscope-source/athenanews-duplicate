@@ -43,6 +43,7 @@ const article = defineType({
     defineField({ name: 'legacyId', type: 'string', readOnly: true, description: 'Preserves the existing article URL and reader-history mapping.' }),
     defineField({ name: 'authors', type: 'array', of: [{ type: 'reference', to: [{ type: 'author' }] }], validation: R => R.required().min(1) }),
     defineField({ name: 'category', type: 'reference', to: [{ type: 'category' }], validation: R => R.required() }),
+    defineField({ name: 'editionRole', title: 'Reviewed edition role (optional)', type: 'string', readOnly: true, description: 'Independent daily publishing assignment; does not replace the editorial category.', options: { list: [{title:'Global',value:'global'},{title:'Space',value:'space'},{title:'Nature',value:'nature'},{title:'Climate',value:'climate'}] } }),
     defineField({ name: 'publishedAt', title: 'Original publication date', type: 'datetime', validation: R => R.required() }),
     defineField({ name: 'updatedAt', title: 'Last editorial update', type: 'datetime' }),
     defineField({ name: 'breaking', title: 'Breaking news', type: 'boolean', initialValue: false }),
