@@ -33,3 +33,16 @@ test('IGO photo credits retain the intergovernmental licence on cover and inline
 
 
 test('nature can accompany the global story',()=>{const g={...make('global'),editionRole:'global'},n={...make('wildlife'),editionRole:'nature'};assert.deepEqual(select([n,g],[],now),[g,n]);});
+
+test('retains reviewed edition role independently from general category, without requiring it for legacy fixtures',()=>{
+ for (const editionRole of ['global','space','climate','nature']) {
+   const item={...make('role-'+editionRole),editionRole,category:'Culture'};
+   const doc=documents(validate(item,now))[2];
+   assert.equal(doc.editionRole,editionRole);
+   assert.equal(doc.category._ref,'category-culture');
+   assert.equal(doc.slug.current,item.slug);
+   assert.equal(doc.publishedAt,item.publishedAt);
+ }
+ const legacy=documents(validate(make('legacy'),now))[2];
+ assert.equal(Object.hasOwn(legacy,'editionRole'),false);
+});

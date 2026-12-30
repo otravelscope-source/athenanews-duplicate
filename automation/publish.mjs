@@ -61,7 +61,7 @@ export function documents(item) {
   return [
     {_id:author,_type:'author',name:item.author.trim(),slug:{_type:'slug',current:item.author.toLowerCase().replace(/[^a-z0-9]+/g,'-')}},
     {_id:'category-'+item.category.toLowerCase(),_type:'category',title:item.category,slug:{_type:'slug',current:item.category.toLowerCase()}},
-    {_id:'article-'+item.sourceLibraryId.replaceAll('_','-'),_type:'article',sourceLibraryId:item.sourceLibraryId,topicKey:item.topicKey,title:item.title,subtitle:item.subtitle || '',slug:{_type:'slug',current:item.slug},publishedAt:item.publishedAt,breaking:false,
+    {_id:'article-'+item.sourceLibraryId.replaceAll('_','-'),_type:'article',sourceLibraryId:item.sourceLibraryId,topicKey:item.topicKey,...(['global','space','climate','nature'].includes(item.editionRole)?{editionRole:item.editionRole}:{}),title:item.title,subtitle:item.subtitle || '',slug:{_type:'slug',current:item.slug},publishedAt:item.publishedAt,breaking:false,
       authors:[{_type:'reference',_ref:author,_key:'author0'}],category:{_type:'reference',_ref:'category-'+item.category.toLowerCase()},
       mainImage:imageDocument(item.image),
       body:item.paragraphs.flatMap((p,n)=>[{_type:'block',_key:'b'+n,style:p.style,markDefs:[],children:[{_type:'span',_key:'s'+n,text:p.text,marks:[]}]},...(item.inlineImages || []).filter(i=>i.afterParagraph===n).map((i,j)=>({...imageDocument(i),_key:'image'+n+'-'+j}))])}
