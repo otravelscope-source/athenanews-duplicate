@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "approved": true,
+  "topicKey": "iss-thermal-loop-b-restoration-eva104-dec29-2026",
+  "slug": "iss-cooling-loop-b-restored-december-2026",
+  "title": "Space station cooling restored after third repair spacewalk",
+  "subtitle": "NASA confirms the second cooling loop is operating normally. Restoring power to affected research equipment is the next step.",
+  "author": "ATHENA",
+  "category": "World",
+  "editionRole": "space",
+  "publishedAt": "2026-12-31T06:00:00.000Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "The International Space Station has regained normal operation of its second external cooling loop after astronauts completed a third repair spacewalk on 29 December, NASA said. The next task is to restore power to equipment switched off while the orbiting laboratory relied on its remaining loop."
+    },
+    {
+      "style": "normal",
+      "text": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk connected four fluid lines to a replacement pump during a six-hour, 27-minute excursion. Controllers on Earth then started the unit successfully. NASA reported that cooling Loop B was operating normally, eight days after it went offline."
+    },
+    {
+      "style": "normal",
+      "text": "That confirmation is the decisive advance beyond the installation reported earlier this week. A pump secured to the station and able to turn its motors is not yet a working cooling circuit. The coolant connections completed on 29 December gave it the route needed to transport heat."
+    },
+    {
+      "style": "h2",
+      "text": "Research equipment comes next"
+    },
+    {
+      "style": "normal",
+      "text": "NASA said teams would spend the following days returning power to nonessential systems and payloads shut down after the 21 December fault. Its completion notice did not identify a date by which every affected experiment would resume, or quantify the scientific work lost during the interruption."
+    },
+    {
+      "style": "normal",
+      "text": "The distinction matters: restoring cooling makes more equipment available for use, but does not establish that every research activity has already restarted. For scientists depending on the station, the operational milestone to watch is the return of those individual systems, alongside continued performance of the repaired loop."
+    },
+    {
+      "style": "normal",
+      "text": "The astronauts also moved the failed pump to an external storage platform on the port-side truss and tidied the worksite. Their excursion ended at 1.33pm US Eastern Standard Time on 29 December, according to NASA."
+    },
+    {
+      "style": "h2",
+      "text": "A repair in several stages"
+    },
+    {
+      "style": "normal",
+      "text": "The replacement followed an obstruction encountered during the first spacewalk on 24 December. In its account of the second excursion, on 27 December, NASA described a stuck device at a fluid-line connector. Menon and Kutryk dismantled a lever that normally helps astronauts engage and release pressurised connections, allowing them to remove the obstruction."
+    },
+    {
+      "style": "normal",
+      "text": "They then disconnected the failed unit, moved it out of its operating position and bolted the spare in place. Five electrical cables were connected. A brief motor test established that the replacement responded, while the four fluid lines remained for the final excursion."
+    },
+    {
+      "style": "normal",
+      "text": "The sequence illustrates a practical constraint of maintaining a spacecraft: an accessible replacement part is useful only if the damaged equipment can be disconnected and the new unit integrated with its surroundings. Mechanical fittings, electrical power and coolant plumbing each have to work together."
+    },
+    {
+      "style": "h2",
+      "text": "Why cooling remains essential in orbit"
+    },
+    {
+      "style": "normal",
+      "text": "A cold environment does not automatically remove heat from working machinery. The station’s equipment and occupants produce heat, and a spacecraft in a vacuum cannot rely on surrounding air to carry that energy away. Its thermal-control hardware provides a managed path from heat-producing equipment to radiators outside."
+    },
+    {
+      "style": "normal",
+      "text": "A NASA technical account distinguishes the station’s internal water circuits from its external ammonia system. The pump module circulates liquid ammonia that takes heat from the internal water loops and carries it to radiators. The water and ammonia remain in separate circuits linked through heat exchangers."
+    },
+    {
+      "style": "normal",
+      "text": "The station also has thermal-control equipment associated with its solar-power systems. The technical account identifies different pump assemblies for that work. A photograph of a radiator therefore illustrates how the station releases heat, without necessarily showing the particular circuit repaired this month."
+    },
+    {
+      "style": "h2",
+      "text": "The value of repairable hardware"
+    },
+    {
+      "style": "normal",
+      "text": "This is not the station’s first major ammonia-pump replacement. In August 2010, NASA astronauts Doug Wheelock and Tracy Caldwell Dyson carried out a series of spacewalks after a pump failed on 31 July, removing half the station’s cooling capability. NASA reported that the second pump maintained cooling while the replacement work proceeded."
+    },
+    {
+      "style": "normal",
+      "text": "That earlier repair provides context, not a diagnosis of the latest failure. NASA’s December completion notice reports the successful restart without presenting a final root-cause finding. Keeping those questions separate allows the repair to be recognised without claiming engineers have explained everything that went wrong."
+    },
+    {
+      "style": "normal",
+      "text": "The achievement is concrete: the second loop is working again. Sustaining that performance and bringing the affected scientific equipment back into service will determine the full recovery of a laboratory whose discoveries depend on reliable everyday infrastructure."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/ISS_and_Endeavour_seen_from_the_Soyuz_TMA-20_spacecraft_23.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS_and_Endeavour_seen_from_the_Soyuz_TMA-20_spacecraft_23.jpg",
+    "caption": "Archive: the International Space Station with shuttle Endeavour docked, photographed from Soyuz TMA-20 on 23 May 2011. This view shows an earlier station configuration, not the December 2026 repair.",
+    "credit": "NASA / Paolo Nespoli / Wikimedia Commons",
+    "license": "Public domain",
+    "alt": "International Space Station and docked shuttle Endeavour above Earth"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/S117E08939_-_STS-117_-_Radiator_on_the_ISS_during_STS-117_Mission_-_DPLA_-_61e374f5f1fe173752760d352cf707ba.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S117E08939_-_STS-117_-_Radiator_on_the_ISS_during_STS-117_Mission_-_DPLA_-_61e374f5f1fe173752760d352cf707ba.jpg",
+      "caption": "Archive: a radiator on the International Space Station during STS-117, 19 June 2007. The image illustrates station heat-rejection hardware; it does not identify the circuit undergoing repair in 2026.",
+      "credit": "NASA Johnson Space Center / National Archives / Wikimedia Commons",
+      "license": "Public domain",
+      "alt": "White radiator panels outside the International Space Station",
+      "afterParagraph": 12
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/NASA_astronaut_Tracy_Caldwell_Dyson%2C_Expedition_24_Quest_Airlock_b.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Tracy_Caldwell_Dyson,_Expedition_24_Quest_Airlock_b.jpg",
+      "caption": "Archive: Tracy Caldwell Dyson prepares to leave the ISS Quest airlock on 7 August 2010 for an earlier ammonia-pump repair. The December 2026 repair was carried out by Anil Menon and Joshua Kutryk.",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public domain",
+      "alt": "Tracy Caldwell Dyson in a spacesuit inside the Quest airlock",
+      "afterParagraph": 16
+    }
+  ],
+  "sourceLibraryId": "libfile_fde3_f-797d816422808191a23773acb05e013b_d4bb33415c08819194f8ee338cc0afcd"
+}
