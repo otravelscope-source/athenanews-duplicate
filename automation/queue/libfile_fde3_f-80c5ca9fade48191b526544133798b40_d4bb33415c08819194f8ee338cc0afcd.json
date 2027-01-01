@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "approved": true,
+  "topicKey": "arizona-jaguar-seis-december-21-2026",
+  "slug": "arizona-jaguar-seis-camera-trap-december-2026",
+  "title": "A third jaguar in less than 18 months has appeared in southern Arizona",
+  "subtitle": "Camera traps have recorded a previously undocumented male, offering fresh evidence of the big cat’s movements at the northern edge of its range.",
+  "author": "ATHENA",
+  "category": "World",
+  "editionRole": "nature",
+  "publishedAt": "2027-01-01T06:00:00.000Z",
+  "review": {
+    "factsChecked": true,
+    "duplicatesChecked": true,
+    "imageRightsChecked": true
+  },
+  "paragraphs": [
+    {
+      "style": "normal",
+      "text": "A remote camera in southern Arizona recorded a jaguar on 21 December that researchers had not previously documented. The University of Arizona’s Wild Cat Research and Conservation Center says the adult male, named Seis, is the sixth individual it has identified since its monitoring project began in 2011 and the third in less than 18 months."
+    },
+    {
+      "style": "normal",
+      "text": "The discovery brings an encouraging end to 2026 for scientists studying one of the Americas’ most elusive predators. It does not mean that six jaguars are living in Arizona at once, nor does it establish that the state has a breeding population. It does show why continued, systematic observation is important in a landscape where an animal may move through several mountain ranges without being seen by people."
+    },
+    {
+      "style": "normal",
+      "text": "Researchers have reported the sighting in the region’s Sky Islands, a series of mountain ranges separated by lower, drier country. The precise location where Seis was photographed has not been made public. That restraint protects the animal and the research programme."
+    },
+    {
+      "style": "h2",
+      "text": "How the cameras reveal a hidden life"
+    },
+    {
+      "style": "normal",
+      "text": "A jaguar’s distinctive coat is a useful tool for identifying individuals. The pattern of markings can be compared across images, allowing scientists to recognise the same animal when it passes a different camera. Rather than merely counting pictures, researchers can build a record of individual movements over time."
+    },
+    {
+      "style": "normal",
+      "text": "The university’s monitoring records illustrate how important that distinction is. Cinco, another adult male identified in 2025, has been recorded repeatedly. A third cat, known as Jaguar Number 4, was documented in 2023, then went unrecorded for more than a year and a half before the team obtained further images in summer 2025."
+    },
+    {
+      "style": "normal",
+      "text": "An apparent absence can therefore reflect the limits of the camera network, rather than a confirmed departure or death. The same principle applies to Seis: one detection establishes that the cat was present, but further records will be needed to tell scientists how it uses the landscape."
+    },
+    {
+      "style": "h2",
+      "text": "The importance of connected habitats"
+    },
+    {
+      "style": "normal",
+      "text": "The mountain ranges of southern Arizona and northern Mexico form part of the jaguar’s wider historical range. According to the US Fish and Wildlife Service, the few males documented in the United States are believed to have dispersed from core populations in Mexico. Most of the species’ range is in Central and South America."
+    },
+    {
+      "style": "normal",
+      "text": "The ability to move between patches of suitable habitat matters to a large predator. Roads, fragmented habitat and human-wildlife conflict can make those journeys harder. Federal conservation officials identify habitat loss, killing related to livestock conflicts and the illegal trade in wildlife parts among the principal threats to jaguars."
+    },
+    {
+      "style": "normal",
+      "text": "In its 2018 recovery plan, the agency set out the need to conserve habitat connectivity and to work across national borders. Its 2024 statement on critical habitat in Arizona reiterated that the agency was not planning to release jaguars in the United States; the focus was on maintaining potential habitat through cooperation with Mexican and other partners."
+    },
+    {
+      "style": "h2",
+      "text": "What would genuine recovery look like?"
+    },
+    {
+      "style": "normal",
+      "text": "A new animal in the scientific record is welcome, but a population recovery is a larger question. The federal recovery plan notes that confirmed female jaguar records in the United States have been absent for decades. Evidence of sustained movements and eventually breeding would tell researchers much more than a single additional photograph. Seis’s arrival is one piece of that longer puzzle."
+    },
+    {
+      "style": "normal",
+      "text": "The record also provides an opportunity for children and young conservation enthusiasts to understand what wildlife monitoring involves. A camera trap can register an animal while people are nowhere nearby, but photographs become science only when they are checked, dated, compared and interpreted carefully. Even a familiar spotted cat on a screen can carry new information."
+    },
+    {
+      "style": "normal",
+      "text": "The next chapter of Seis’s story will depend on whether researchers encounter him again and what those encounters reveal. The animal’s appearance is a reason to protect the places where wildlife can move, not an excuse to declare conservation work complete. For now, the remarkable fact is that this elusive species is still being documented at the northern edge of its range."
+    },
+    {
+      "style": "normal",
+      "text": "The Athena Perspective."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/El-jefe-jaguar-fws1.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El-jefe-jaguar-fws1.jpg",
+    "caption": "Archive: El Jefe, an earlier male jaguar photographed in Arizona on 11 September 2013; this is not Seis.",
+    "credit": "U.S. Fish and Wildlife Service / Wikimedia Commons",
+    "license": "Public domain",
+    "alt": "Earlier wild male jaguar walking past a camera"
+  },
+  "inlineImages": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/SkyIslands_from_SantaCatalinaMtns.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SkyIslands_from_SantaCatalinaMtns.JPG",
+      "caption": "Archive: Mountain ranges viewed from the Santa Catalina Mountains, Arizona (undated); regional landscape, not the site where Seis was recorded.",
+      "credit": "U.S. Department of Transportation / Wikimedia Commons",
+      "license": "Public domain",
+      "alt": "Distant sky island mountain ranges in Arizona",
+      "afterParagraph": 3
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Jaguar_%28Panthera_onca%29_en_Zacango_1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaguar_%28Panthera_onca%29_en_Zacango_1.jpg",
+      "caption": "Archive: A captive jaguar at Zacango Zoo, State of Mexico, 25 February 2018; species illustration, not Seis.",
+      "credit": "Rivera0997 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "alt": "Jaguar with rosette-patterned coat at Zacango Zoo",
+      "afterParagraph": 8
+    }
+  ],
+  "sourceLibraryId": "libfile_fde3_f-80c5ca9fade48191b526544133798b40_d4bb33415c08819194f8ee338cc0afcd"
+}
